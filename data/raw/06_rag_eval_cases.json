@@ -1,0 +1,149 @@
+[
+  {
+    "query": "I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?",
+    "relevant_source_ids": [
+      "QA001"
+    ],
+    "category": "Fraud"
+  },
+  {
+    "query": "How long does fraud investigation take?",
+    "relevant_source_ids": [
+      "QA002"
+    ],
+    "category": "Fraud"
+  },
+  {
+    "query": "Someone used my OTP to transfer money. Can I get a refund?",
+    "relevant_source_ids": [
+      "QA003"
+    ],
+    "category": "Fraud"
+  },
+  {
+    "query": "Multiple small transactions are showing up that I didn't make",
+    "relevant_source_ids": [
+      "QA004"
+    ],
+    "category": "Fraud"
+  },
+  {
+    "query": "I received an OTP I didn't request. Is my account safe?",
+    "relevant_source_ids": [
+      "QA005"
+    ],
+    "category": "Fraud"
+  },
+  {
+    "query": "What is the minimum CIBIL score required for a personal loan?",
+    "relevant_source_ids": [
+      "QA006"
+    ],
+    "category": "Loan"
+  },
+  {
+    "query": "How long will my home loan take to get approved?",
+    "relevant_source_ids": [
+      "QA007"
+    ],
+    "category": "Loan"
+  },
+  {
+    "query": "Can I foreclose my floating rate home loan without charges?",
+    "relevant_source_ids": [
+      "QA008"
+    ],
+    "category": "Loan"
+  },
+  {
+    "query": "My loan application was rejected. What can I do?",
+    "relevant_source_ids": [
+      "QA009"
+    ],
+    "category": "Loan"
+  },
+  {
+    "query": "I lost my job. Can I pause my loan EMIs?",
+    "relevant_source_ids": [
+      "QA010"
+    ],
+    "category": "Loan"
+  },
+  {
+    "query": "Why is my account restricted? I submitted KYC documents last week.",
+    "relevant_source_ids": [
+      "QA011"
+    ],
+    "category": "KYC"
+  },
+  {
+    "query": "My Aadhaar name and bank name don't match. How do I fix this?",
+    "relevant_source_ids": [
+      "QA012"
+    ],
+    "category": "KYC"
+  },
+  {
+    "query": "What documents do I need for KYC?",
+    "relevant_source_ids": [
+      "QA013"
+    ],
+    "category": "KYC"
+  },
+  {
+    "query": "How often do I need to update my KYC?",
+    "relevant_source_ids": [
+      "QA014"
+    ],
+    "category": "KYC"
+  },
+  {
+    "query": "I'm locked out of my net banking. How do I regain access?",
+    "relevant_source_ids": [
+      "QA015"
+    ],
+    "category": "Account Access"
+  },
+  {
+    "query": "My salary hasn't been credited even though it's the 5th",
+    "relevant_source_ids": [
+      "QA016"
+    ],
+    "category": "Account Access"
+  },
+  {
+    "query": "I got a call from someone claiming to be from the bank asking for my CVV",
+    "relevant_source_ids": [
+      "QA017"
+    ],
+    "category": "Fraud"
+  },
+  {
+    "query": "Can I open a joint account with my spouse?",
+    "relevant_source_ids": [
+      "QA018"
+    ],
+    "category": "Account Access"
+  },
+  {
+    "query": "What is the maximum education loan I can get for studying abroad?",
+    "relevant_source_ids": [
+      "QA019"
+    ],
+    "category": "Loan"
+  },
+  {
+    "query": "My video KYC keeps failing. What should I do?",
+    "relevant_source_ids": [
+      "QA020"
+    ],
+    "category": "KYC"
+  },
+  {
+    "query": "How can I contact customer support?",
+    "relevant_source_ids": [
+      "GEN001"
+    ],
+    "category": "General"
+  }
+]

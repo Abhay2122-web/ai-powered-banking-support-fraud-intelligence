@@ -1,0 +1,451 @@
+{
+  "evaluation": "category-aware curated QA source-ID retrieval evaluation",
+  "cases": 21,
+  "k": 4,
+  "recall_at_k": 1.0,
+  "mrr_at_k": 1.0,
+  "case_results": [
+    {
+      "query": "I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?",
+      "category": "Fraud",
+      "relevant_ids": [
+        "QA001"
+      ],
+      "retrieved_sources": [
+        "QA001",
+        "TKT-10021",
+        "TKT-10005",
+        "TKT-10003"
+      ],
+      "ranked_scores": [
+        0.8678,
+        0.64,
+        0.6367,
+        0.6362
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "How long does fraud investigation take?",
+      "category": "Fraud",
+      "relevant_ids": [
+        "QA002"
+      ],
+      "retrieved_sources": [
+        "QA002",
+        "fraud_handling_policy.txt",
+        "fraud_handling_policy.txt",
+        "TKT-10031"
+      ],
+      "ranked_scores": [
+        0.8513,
+        0.534,
+        0.507,
+        0.4317
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "Someone used my OTP to transfer money. Can I get a refund?",
+      "category": "Fraud",
+      "relevant_ids": [
+        "QA003"
+      ],
+      "retrieved_sources": [
+        "QA003",
+        "QA005",
+        "TKT-10011",
+        "TKT-10046"
+      ],
+      "ranked_scores": [
+        0.8489,
+        0.5498,
+        0.5258,
+        0.4337
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "Multiple small transactions are showing up that I didn't make",
+      "category": "Fraud",
+      "relevant_ids": [
+        "QA004"
+      ],
+      "retrieved_sources": [
+        "QA004",
+        "TKT-10026",
+        "TKT-10005",
+        "TKT-10003"
+      ],
+      "ranked_scores": [
+        0.7446,
+        0.6061,
+        0.3856,
+        0.3826
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "I received an OTP I didn't request. Is my account safe?",
+      "category": "Fraud",
+      "relevant_ids": [
+        "QA005"
+      ],
+      "retrieved_sources": [
+        "QA005",
+        "TKT-10011",
+        "QA003",
+        "QA017"
+      ],
+      "ranked_scores": [
+        0.8893,
+        0.6703,
+        0.6095,
+        0.4962
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "What is the minimum CIBIL score required for a personal loan?",
+      "category": "Loan",
+      "relevant_ids": [
+        "QA006"
+      ],
+      "retrieved_sources": [
+        "QA006",
+        "loan_processing_policy.txt",
+        "TKT-10064",
+        "TKT-10062"
+      ],
+      "ranked_scores": [
+        0.8898,
+        0.6741,
+        0.5737,
+        0.5733
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "How long will my home loan take to get approved?",
+      "category": "Loan",
+      "relevant_ids": [
+        "QA007"
+      ],
+      "retrieved_sources": [
+        "QA007",
+        "loan_processing_policy.txt",
+        "TKT-10054",
+        "TKT-10052"
+      ],
+      "ranked_scores": [
+        0.8891,
+        0.5885,
+        0.5518,
+        0.5447
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "Can I foreclose my floating rate home loan without charges?",
+      "category": "Loan",
+      "relevant_ids": [
+        "QA008"
+      ],
+      "retrieved_sources": [
+        "QA008",
+        "loan_processing_policy.txt",
+        "TKT-10085",
+        "TKT-10083"
+      ],
+      "ranked_scores": [
+        0.8893,
+        0.5707,
+        0.4878,
+        0.4873
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "My loan application was rejected. What can I do?",
+      "category": "Loan",
+      "relevant_ids": [
+        "QA009"
+      ],
+      "retrieved_sources": [
+        "QA009",
+        "TKT-10065",
+        "TKT-10063",
+        "TKT-10062"
+      ],
+      "ranked_scores": [
+        0.8316,
+        0.7887,
+        0.7862,
+        0.7853
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "I lost my job. Can I pause my loan EMIs?",
+      "category": "Loan",
+      "relevant_ids": [
+        "QA010"
+      ],
+      "retrieved_sources": [
+        "QA010",
+        "TKT-10096",
+        "QA009",
+        "TKT-10056"
+      ],
+      "ranked_scores": [
+        0.8488,
+        0.5356,
+        0.3544,
+        0.3481
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "Why is my account restricted? I submitted KYC documents last week.",
+      "category": "KYC",
+      "relevant_ids": [
+        "QA011"
+      ],
+      "retrieved_sources": [
+        "QA011",
+        "TKT-10126",
+        "kyc_policy.txt",
+        "TKT-10101"
+      ],
+      "ranked_scores": [
+        0.9038,
+        0.7653,
+        0.6402,
+        0.6085
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "My Aadhaar name and bank name don't match. How do I fix this?",
+      "category": "KYC",
+      "relevant_ids": [
+        "QA012"
+      ],
+      "retrieved_sources": [
+        "QA012",
+        "TKT-10131",
+        "TKT-10111",
+        "TKT-10101"
+      ],
+      "ranked_scores": [
+        0.8846,
+        0.7355,
+        0.5472,
+        0.4738
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "What documents do I need for KYC?",
+      "category": "KYC",
+      "relevant_ids": [
+        "QA013"
+      ],
+      "retrieved_sources": [
+        "QA013",
+        "TKT-10126",
+        "kyc_policy.txt",
+        "QA011"
+      ],
+      "ranked_scores": [
+        0.8557,
+        0.6327,
+        0.6301,
+        0.6007
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "How often do I need to update my KYC?",
+      "category": "KYC",
+      "relevant_ids": [
+        "QA014"
+      ],
+      "retrieved_sources": [
+        "QA014",
+        "kyc_policy.txt",
+        "TKT-10116",
+        "kyc_policy.txt"
+      ],
+      "ranked_scores": [
+        0.8616,
+        0.6102,
+        0.6019,
+        0.6015
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "I'm locked out of my net banking. How do I regain access?",
+      "category": "Account Access",
+      "relevant_ids": [
+        "QA015"
+      ],
+      "retrieved_sources": [
+        "QA015",
+        "TKT-10151",
+        "TKT-10161",
+        "TKT-10172"
+      ],
+      "ranked_scores": [
+        0.8878,
+        0.6535,
+        0.3427,
+        0.2667
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "My salary hasn't been credited even though it's the 5th",
+      "category": "Account Access",
+      "relevant_ids": [
+        "QA016"
+      ],
+      "retrieved_sources": [
+        "QA016",
+        "TKT-10166",
+        "TKT-10177",
+        "TKT-10179"
+      ],
+      "ranked_scores": [
+        0.6916,
+        0.4615,
+        0.3742,
+        0.3711
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "I got a call from someone claiming to be from the bank asking for my CVV",
+      "category": "Fraud",
+      "relevant_ids": [
+        "QA017"
+      ],
+      "retrieved_sources": [
+        "QA017",
+        "QA001",
+        "fraud_handling_policy.txt",
+        "QA003"
+      ],
+      "ranked_scores": [
+        0.877,
+        0.4619,
+        0.3822,
+        0.3781
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "Can I open a joint account with my spouse?",
+      "category": "Account Access",
+      "relevant_ids": [
+        "QA018"
+      ],
+      "retrieved_sources": [
+        "QA018",
+        "TKT-10181",
+        "QA015",
+        "TKT-10151"
+      ],
+      "ranked_scores": [
+        0.8551,
+        0.6034,
+        0.221,
+        0.2021
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "What is the maximum education loan I can get for studying abroad?",
+      "category": "Loan",
+      "relevant_ids": [
+        "QA019"
+      ],
+      "retrieved_sources": [
+        "QA019",
+        "loan_processing_policy.txt",
+        "TKT-10071",
+        "loan_processing_policy.txt"
+      ],
+      "ranked_scores": [
+        0.9054,
+        0.5445,
+        0.5233,
+        0.4658
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "My video KYC keeps failing. What should I do?",
+      "category": "KYC",
+      "relevant_ids": [
+        "QA020"
+      ],
+      "retrieved_sources": [
+        "QA020",
+        "TKT-10106",
+        "TKT-10126",
+        "TKT-10116"
+      ],
+      "ranked_scores": [
+        0.8124,
+        0.7458,
+        0.3962,
+        0.3956
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query": "How can I contact customer support?",
+      "category": "General",
+      "relevant_ids": [
+        "GEN001"
+      ],
+      "retrieved_sources": [
+        "GEN001",
+        "GEN005",
+        "GEN007",
+        "GEN002"
+      ],
+      "ranked_scores": [
+        0.7117,
+        0.5447,
+        0.5074,
+        0.4015
+      ],
+      "hit_at_k": true,
+      "reciprocal_rank": 1.0
+    }
+  ],
+  "limitations": "Measures expected-source retrieval only. It does not measure answer correctness, factuality, policy currency, or real-world banking performance."
+}

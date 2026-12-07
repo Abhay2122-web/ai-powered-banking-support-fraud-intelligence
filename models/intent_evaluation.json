@@ -1,0 +1,200 @@
+{
+  "evaluation": "grouped holdout on unique normalized query templates",
+  "model": "Word TF-IDF + Logistic Regression",
+  "original_rows": 240,
+  "synthetic_general_examples_added": 20,
+  "synthetic_account_access_examples_added": 20,
+  "note": "General examples are curated synthetic examples added because the supplied ticket dataset contains no General category.",
+  "exact_unique_queries": 106,
+  "unique_normalized_templates": 87,
+  "duplicate_rows_excluded_from_training_weight": 153,
+  "train_templates": 65,
+  "test_templates": 22,
+  "accuracy": 0.7727272727272727,
+  "classification_report": {
+    "Account Access": {
+      "precision": 0.7,
+      "recall": 0.875,
+      "f1-score": 0.7777777777777778,
+      "support": 8.0
+    },
+    "Fraud/Unauthorized": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "General": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "KYC": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "Loan": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1-score": 0.6666666666666666,
+      "support": 2.0
+    },
+    "accuracy": 0.7727272727272727,
+    "macro avg": {
+      "precision": 0.8400000000000001,
+      "recall": 0.7683333333333333,
+      "f1-score": 0.7599999999999999,
+      "support": 22.0
+    },
+    "weighted avg": {
+      "precision": 0.8454545454545456,
+      "recall": 0.7727272727272727,
+      "f1-score": 0.7757575757575758,
+      "support": 22.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      7,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "labels": [
+    "Account Access",
+    "Fraud/Unauthorized",
+    "General",
+    "KYC",
+    "Loan"
+  ],
+  "group_counts_by_category": {
+    "Account Access": 30,
+    "Fraud/Unauthorized": 17,
+    "General": 20,
+    "KYC": 10,
+    "Loan": 10
+  },
+  "test_template_examples": [
+    {
+      "category": "Account Access",
+      "query": "My net banking account is locked after failed attempts"
+    },
+    {
+      "category": "General",
+      "query": "What services does the bank provide?"
+    },
+    {
+      "category": "General",
+      "query": "How do I give feedback about the service?"
+    },
+    {
+      "category": "Account Access",
+      "query": "How can I reset my banking password?"
+    },
+    {
+      "category": "KYC",
+      "query": "My company account KYC documents were submitted but account is still restricted"
+    },
+    {
+      "category": "KYC",
+      "query": "I can't complete video KYC \u2014 the link keeps failing"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "I received an OTP but never requested it"
+    },
+    {
+      "category": "Account Access",
+      "query": "I cannot log in to my bank account"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "I found a duplicate charge of \u20b9999 on my statement"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "I got a message that \u20b915,000 was debited but I didn't shop"
+    },
+    {
+      "category": "Account Access",
+      "query": "I want to add my wife as a joint account holder"
+    },
+    {
+      "category": "Account Access",
+      "query": "My mobile banking login keeps failing"
+    },
+    {
+      "category": "Account Access",
+      "query": "I cannot access my account through the mobile app"
+    },
+    {
+      "category": "KYC",
+      "query": "I need to update my mobile number for KYC"
+    },
+    {
+      "category": "Loan",
+      "query": "My personal loan was approved but I haven't received the amount"
+    },
+    {
+      "category": "General",
+      "query": "How do I change my preferred language?"
+    },
+    {
+      "category": "Loan",
+      "query": "I applied for a business loan 3 weeks ago and heard nothing"
+    },
+    {
+      "category": "Account Access",
+      "query": "My cheque was returned even though I had sufficient balance"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "I never signed up for this subscription but \u20b95,000 is charged monthly"
+    },
+    {
+      "category": "General",
+      "query": "Where can I find information about service availability?"
+    },
+    {
+      "category": "General",
+      "query": "What should I do if the banking app is not loading?"
+    },
+    {
+      "category": "Account Access",
+      "query": "My password reset link is not working for net banking"
+    }
+  ]
+}

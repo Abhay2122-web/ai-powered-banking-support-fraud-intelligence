@@ -1,0 +1,58 @@
+[
+  {
+    "id": "GEN001",
+    "category": "General",
+    "question": "How can I contact customer support?",
+    "answer": "Use the contact options published inside your bank's official mobile application or on the bank's official website. You may also use the customer-care number printed on your bank statement or payment card. Do not rely on phone numbers received from unknown callers, messages, or search advertisements.",
+    "suggested_action": "Direct the customer to verified contact details in the official app, website, statement or card."
+  },
+  {
+    "id": "GEN002",
+    "category": "General",
+    "question": "What should I do if the banking app is not working?",
+    "answer": "Check your internet connection, update the app through the official app store, and retry. Never install an app or share credentials from a link sent by an unknown person. If the issue continues, contact support through the bank's official website or app.",
+    "suggested_action": "Offer basic troubleshooting and route persistent problems to verified technical support."
+  },
+  {
+    "id": "GEN003",
+    "category": "General",
+    "question": "Where can I find bank service charges and terms?",
+    "answer": "Check the service-charge schedule and terms published on your bank's official website or request the current schedule through a verified branch or support channel. Charges may vary by account and product.",
+    "suggested_action": "Direct the customer to the current official schedule; do not quote unverified fees."
+  },
+  {
+    "id": "GEN004",
+    "category": "General",
+    "question": "How can I find the nearest bank branch?",
+    "answer": "Use the branch locator on the bank's official website or mobile application. Confirm the branch address and working hours before visiting.",
+    "suggested_action": "Share the official branch-locator route; do not invent branch addresses or hours."
+  },
+  {
+    "id": "GEN005",
+    "category": "General",
+    "question": "How can I give feedback or raise a general complaint?",
+    "answer": "Use the grievance or feedback option in the bank's official app or website, or contact a verified branch. Keep the complaint reference number for follow-up. Do not share passwords, PINs, OTPs or CVV values.",
+    "suggested_action": "Guide the customer to an official grievance channel and retain the complaint reference."
+  },
+  {
+    "id": "GEN006",
+    "category": "General",
+    "question": "What services does a bank generally provide?",
+    "answer": "Banks commonly provide deposit accounts, payments, cards, loans and customer support. Product availability, eligibility and fees depend on the specific bank and product; consult the bank's current official information.",
+    "suggested_action": "Ask which service the customer wants information about and retrieve the corresponding official product information."
+  },
+  {
+    "id": "GEN007",
+    "category": "General",
+    "question": "How do I update my communication preferences?",
+    "answer": "Use the profile or service-request section of the bank's official app or website, or contact a verified branch. The available update methods depend on the bank's process.",
+    "suggested_action": "Direct the customer to authenticated profile settings or a verified support channel."
+  },
+  {
+    "id": "GEN008",
+    "category": "General",
+    "question": "How do I download the bank's mobile application?",
+    "answer": "Find the application through the official link on the bank's website or by checking the publisher name in the official app store. Avoid APK files or links sent by unknown people.",
+    "suggested_action": "Direct the customer to the official website/app-store listing; never provide an unverified download link."
+  }
+]

@@ -1,0 +1,43 @@
+feature,value,rows,fraud_count,fraud_rate
+is_international,No,1756,0,0.0
+is_international,Yes,244,244,1.0
+velocity_flag,No,1838,82,0.04461371055495103
+velocity_flag,Yes,162,162,1.0
+geo_anomaly_flag,No,1756,0,0.0
+geo_anomaly_flag,Yes,244,244,1.0
+high_amount_flag,No,1859,103,0.055406132329209254
+high_amount_flag,Yes,141,141,1.0
+merchant_category,Apparel,125,0,0.0
+merchant_category,Crypto,40,40,1.0
+merchant_category,Digital,47,47,1.0
+merchant_category,E-commerce,362,0,0.0
+merchant_category,Entertainment,98,0,0.0
+merchant_category,Food Delivery,253,0,0.0
+merchant_category,Grocery,136,0,0.0
+merchant_category,International,88,88,1.0
+merchant_category,Subscription,251,0,0.0
+merchant_category,Transport,229,0,0.0
+merchant_category,Travel,211,0,0.0
+merchant_category,Unknown,69,69,1.0
+merchant_category,Wallet,91,0,0.0
+transaction_type,ATM,61,61,1.0
+transaction_type,Card-Not-Present,67,67,1.0
+transaction_type,Credit Card,299,0,0.0
+transaction_type,Debit Card,312,0,0.0
+transaction_type,NEFT,50,50,1.0
+transaction_type,Net Banking,309,0,0.0
+transaction_type,UPI,902,66,0.07317073170731707
+city,Ahmedabad,248,0,0.0
+city,Bangalore,219,0,0.0
+city,Chennai,211,0,0.0
+city,Delhi,249,0,0.0
+city,Dubai,38,38,1.0
+city,Hyderabad,198,0,0.0
+city,Kolkata,215,0,0.0
+city,Kuala Lumpur,43,43,1.0
+city,London,47,47,1.0
+city,Mumbai,206,0,0.0
+city,New York,49,49,1.0
+city,Pune,210,0,0.0
+city,Singapore,29,29,1.0
+city,Unknown,38,38,1.0

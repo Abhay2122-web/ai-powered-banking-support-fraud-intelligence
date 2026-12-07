@@ -1,0 +1,1218 @@
+[
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "IMPORTANT DATA DISCLAIMER: This is synthetic educational sample content supplied for the capstone. It is NOT an official policy of any real bank and must NOT be treated as current RBI/legal guidance. Verify every regulatory statement, liability rule, timeline, fee, contact detail and procedure against the relevant bank's current official policy and authoritative regulator publications before customer use. Placeholder contact details are not callable.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "ebe4c51806bb290f1b3af677637b928f1b8bdcab892ce73255e27a0155be4ef2",
+    "part": 1
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "FRAUD HANDLING POLICY — RETAIL BANKING\nVersion 3.2 | Effective: 01-Jan-2024\nIssuing Authority: Chief Risk Officer",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "3780bd6f87cf5c453b7308856c7069cfbbb0ca094488a1680faa3d716d9b06cd",
+    "part": 2
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "1. SCOPE\nThis policy applies to all unauthorized transactions, card fraud, UPI fraud, net banking fraud, and identity theft cases reported by retail banking customers.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "8b130cc0706eb00f6d71eb1920ea76e0bfce53632be183b79e5189a8967d0b0a",
+    "part": 3
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "2. DEFINITIONS\n2.1 Unauthorized Transaction: Any debit from a customer account not initiated or authorized by the account holder.\n2.2 Card-Present Fraud: Fraudulent transaction using physical card at POS or ATM.\n2.3 Card-Not-Present (CNP) Fraud: Online or MOTO transactions without physical card.\n2.4 Account Takeover: Unauthorized access to customer banking credentials.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "42a0b7f69ad5ac9094f818503b41b75c7d45559aa2920ba9755e824fb5c35a4c",
+    "part": 4
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "3. CUSTOMER REPORTING PROCESS\n3.1 Customers must report unauthorized transactions within 72 hours via:\n   - Toll-free helpline: 1800-XXX-XXXX (24x7)\n   - Mobile banking application → Report Fraud\n   - Nearest branch\n   - Written complaint to nodal officer\n3.2 Zero Liability applies if customer reports within 3 working days of unauthorized transaction.\n3.3 For delay of 4-7 days: Customer liability limited to ₹10,000.\n3.4 Beyond 7 days: Customer liability as per transaction amount, subject to investigation.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "c00afd9c0c8058a26f8acecafc541959b12fe594951d9a566ae3fc10d8990752",
+    "part": 5
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "4. BANK RESPONSE SLA\n4.1 Acknowledgement: Within 1 working hour of complaint.\n4.2 Card/Account Block: Immediately on customer request, within 30 minutes.\n4.3 Provisional Credit: Within 10 working days for CNP fraud.\n4.4 Investigation completion: 30-45 working days.\n4.5 Final Resolution: Refund or rejection notice within 45 working days.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "b1f7cb243a8db9a7caa5d914ae7bcb9629c27c78cd30c6b07aac519c80e9fa66",
+    "part": 6
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "5. RISK CLASSIFICATION\nHIGH RISK — Immediate escalation required:\n  - Transaction amount > ₹50,000\n  - Multiple fraudulent transactions\n  - Suspected SIM swap or phishing\n  - Cross-border fraudulent transactions\n  - Account takeover attempt",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "703ed0cfa0ab6c1c1ccf57e8103f5528baf7e4cc1daadc295ef82578191ce42e",
+    "part": 7
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "MEDIUM RISK — Senior agent review:\n  - Transaction amount ₹10,000–₹50,000\n  - Single unauthorized recurring charge\n  - Merchant dispute",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "50d326ba9c98e7679cf8fe4bf25aa0158632805360b414cf3ac99a54415e2407",
+    "part": 8
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "LOW RISK — Standard agent handling:\n  - Transaction amount < ₹10,000\n  - Suspected duplicate charge\n  - Subscription dispute",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "860c24b07d628050b49522171c2e9ee371d97130b3fc8b3c36d746fb1066b6aa",
+    "part": 9
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "6. MANDATORY ACTIONS FOR HIGH-RISK CASES\n6.1 Block all payment instruments immediately.\n6.2 Reset net banking and mobile banking credentials.\n6.3 Notify fraud risk team within 1 hour.\n6.4 File SAR (Suspicious Activity Report) with FIU-IND if amount > ₹5L.\n6.5 Preserve all logs and transaction records for 7 years.\n6.6 Initiate chargeback with acquiring bank within 24 hours for card fraud.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "89b7fa9e6a85858873afdb703fe6441c97e6da4e184f453d932d9004ec700fc5",
+    "part": 10
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "7. CHARGEBACK PROCESS\n7.1 First Presentment: Bank sends dispute to merchant's acquirer.\n7.2 Merchant Response: Merchant has 30 days to respond.\n7.3 Pre-Arbitration: If merchant rejects, bank files pre-arbitration.\n7.4 Arbitration: Final resolution by card network (Visa/Mastercard/RuPay).",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "d8c9a64789450d5c6ebf6abdd7d8465f48adf2bb83a718bb80f3676418d9ec4f",
+    "part": 11
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "8. CUSTOMER COMMUNICATION STANDARDS\n8.1 Acknowledge within 1 working hour.\n8.2 Provide unique complaint reference number.\n8.3 Update customer every 7 days on investigation progress.\n8.4 Never ask customer to share OTP, PIN, or CVV over phone or email.\n8.5 Use empathetic language; customer is a victim.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "d2c72cf11098ac859e05505dbcec557894df27bbabc7fe0bb0cbb6eb3b6f1610",
+    "part": 12
+  },
+  {
+    "source": "fraud_handling_policy.txt",
+    "text": "9. REGULATORY COMPLIANCE\n9.1 RBI Master Direction on Limiting Liability of Customers (2017) applies.\n9.2 All fraud cases > ₹1 crore to be reported to RBI within 24 hours.\n9.3 Quarterly fraud MIS to be submitted to Board Risk Committee.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "cf47625d11dc4e0af051acb8d13f148ae650aaffb39bae61a9446bfb88b2e777",
+    "part": 13
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "IMPORTANT DATA DISCLAIMER: This is synthetic educational sample content supplied for the capstone. It is NOT an official policy of any real bank and must NOT be treated as current RBI/legal guidance. Verify every regulatory statement, liability rule, timeline, fee, contact detail and procedure against the relevant bank's current official policy and authoritative regulator publications before customer use. Placeholder contact details are not callable.",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "511e0362557a84ffe9c85e4c9c36f30052e1cbdad94633fa084e32d3b4f48f3c",
+    "part": 1
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "KYC & AML POLICY — CUSTOMER DUE DILIGENCE\nVersion 5.1 | Effective: 01-Apr-2024\nIssuing Authority: Chief Compliance Officer",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "8fe0ff3eb760b230aa48cc3a3dc6e8c061135bffcbaf4ee2da1e80fd9a68de85",
+    "part": 2
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "1. REGULATORY FRAMEWORK\nThis policy is governed by:\n  - Prevention of Money Laundering Act (PMLA) 2002\n  - RBI Master Direction on KYC (2016, updated 2023)\n  - FATF Recommendations\n  - Foreign Exchange Management Act (FEMA) 1999",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "eff2544a0af32bbd0b10ac191ab1838bcce68f0641c7d6a6dc966d18d2ec21e4",
+    "part": 3
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "2. CUSTOMER IDENTIFICATION REQUIREMENTS\n2.1 Officially Valid Documents (OVDs) for Individuals:\n  - Aadhaar (mandatory for resident Indians)\n  - Passport\n  - Driving Licence\n  - Voter's Identity Card\n  - NREGA Job Card\n  - PAN Card (for financial transactions > ₹50,000)",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "c176eaa75a62dfee8c6e0f2524d40c1f1cc621bddf4bdc34e0333a497d81d056",
+    "part": 4
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "2.2 Documents for Non-Individuals (Companies/Firms):\n  - Certificate of Incorporation\n  - Memorandum and Articles of Association\n  - Board Resolution\n  - PAN of entity and all directors/partners\n  - Proof of registered office address",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "3bb2b2f06ae940f9b1654653bd8da8bbeca342cff02636a7ffcab1035f3e493b",
+    "part": 5
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "3. KYC CATEGORIES\n3.1 Simplified KYC: Applicable for low-risk accounts with annual credit < ₹1L.\n3.2 Full KYC: Mandatory for all other accounts. Requires OVD + photograph.\n3.3 Enhanced Due Diligence (EDD): Mandatory for PEP, NRI, high-value, high-risk customers.",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "892607888ca84cba133dc1d9b933770fc503ffbecbbcf8f8abdd3bab4d13dcc8",
+    "part": 6
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "4. PERIODIC KYC REVIEW\n4.1 High Risk customers: Every 2 years\n4.2 Medium Risk customers: Every 8 years\n4.3 Low Risk customers: Every 10 years\n4.4 NRI accounts: Annual review mandatory\n4.5 Dormant accounts: Full KYC on reactivation",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "8de4988b7ed47a005729d20550b2ae185f255dfee6e45b96d5fc4ed4490d3566",
+    "part": 7
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "5. VIDEO-BASED CUSTOMER IDENTIFICATION PROCESS (V-CIP)\n5.1 Customer must be physically present for live video interaction.\n5.2 Liveliness check mandatory — static image not accepted.\n5.3 Facial match with OVD photograph to be conducted.\n5.4 Agent must verify document details live on screen.\n5.5 Session to be recorded and stored for 5 years.\n5.6 Geolocation of customer to be captured during V-CIP.",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "cc13766efef9a04ed6788ffb1c95f7e3b2da64c796f16c61ff584d3b263aaf0d",
+    "part": 8
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "6. CONSEQUENCES OF NON-COMPLIANCE\n6.1 Account to be restricted: No credits/debits above ₹10,000.\n6.2 Freeze after 6 months of pending KYC.\n6.3 Account closure after 12 months if KYC not completed.\n6.4 Regulatory reporting to Financial Intelligence Unit (FIU-IND).",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "f3d5874d7ffbc4e1bc7580712aa15db127be6822a1feaeea6081f5b48f1b3558",
+    "part": 9
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "7. CUSTOMER RIGHTS\n7.1 Right to be informed of KYC requirements at account opening.\n7.2 Right to update KYC information at any branch.\n7.3 Right to appeal account freeze decision within 30 days.\n7.4 Right to receive a copy of submitted documents.",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "f16fbd9be2125b9e2ec6e3bfe2b31456f60a78c6853a9398459a2162292383b4",
+    "part": 10
+  },
+  {
+    "source": "kyc_policy.txt",
+    "text": "8. STAFF OBLIGATIONS\n8.1 Never photocopy OVDs without customer consent.\n8.2 Mask Aadhaar number (last 4 digits only) in records.\n8.3 Report suspicious customers to Compliance immediately.\n8.4 Maintain customer confidentiality as per IT Act 2000.",
+    "category": "KYC",
+    "kind": "policy",
+    "content_hash": "97a684dafeab72a3bca620e4c9e48ff4cefceffef7b9d146a301c03c49503b36",
+    "part": 11
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "IMPORTANT DATA DISCLAIMER: This is synthetic educational sample content supplied for the capstone. It is NOT an official policy of any real bank and must NOT be treated as current RBI/legal guidance. Verify every regulatory statement, liability rule, timeline, fee, contact detail and procedure against the relevant bank's current official policy and authoritative regulator publications before customer use. Placeholder contact details are not callable.",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "b9d2201037f743c4c49882e914fd3c77c0bd60fd6367a1f26ba204dcbf86a6c1",
+    "part": 1
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "RETAIL LOAN PROCESSING POLICY\nVersion 4.0 | Effective: 01-Jan-2024\nIssuing Authority: Head of Retail Credit",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "b1eea553b27194faa7763d0de2e21586afb451a6474c48f1a86bcbd0c1c15161",
+    "part": 2
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "1. LOAN PRODUCT CATEGORIES\n1.1 Home Loan: Up to ₹5 crore, tenure up to 30 years, LTV max 80%\n1.2 Personal Loan: Up to ₹30L, tenure up to 5 years, unsecured\n1.3 Car Loan: Up to ₹50L, tenure up to 7 years, vehicle as collateral\n1.4 Education Loan: Up to ₹20L (domestic), ₹40L (abroad), moratorium during study\n1.5 Business Loan: Up to ₹2 crore, secured/unsecured, tenure up to 7 years",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "daaf048a84ef2bafaa78b153272e8c9c661f003a154c411c9c78b21b1691ffc8",
+    "part": 3
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "2. ELIGIBILITY CRITERIA\n2.1 Minimum age: 21 years; Maximum age at loan maturity: 65 years (salaried), 70 years (self-employed)\n2.2 Minimum CIBIL Score:\n  - Home Loan: 700\n  - Personal Loan: 720\n  - Car Loan: 680\n  - Business Loan: 700\n2.3 Minimum Income:\n  - Salaried: ₹25,000/month net take-home\n  - Self-employed: ₹3L annual net profit (ITR-based)\n2.4 Employment stability: Minimum 2 years with current employer (salaried)",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "a3c7900b124bfc65021115d1a1ccaede7dc3a2a3660899243efadad100da7291",
+    "part": 4
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "3. DOCUMENT CHECKLIST\n3.1 Common documents (all loans):\n  - KYC documents (Aadhaar + PAN)\n  - Last 6-month bank statement\n  - Last 3-month salary slips (salaried) / Last 2-year ITR (self-employed)\n  - Loan application form",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "c2e8a228974cd7232bf8f2827a4b587737c5721cf40ff920d51e4d4a1f74992e",
+    "part": 5
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "3.2 Additional (Home Loan):\n  - Property documents, Title deed, Sale agreement\n  - NOC from builder/society\n  - Approved building plan",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "b142c2e4051c308a4d88dad38da3ea139d1e90a4ac35c15b2c1bc010ea89f52d",
+    "part": 6
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "3.3 Additional (Business Loan):\n  - GST returns (last 2 years)\n  - Audited balance sheet\n  - Business continuity proof (min 3 years)",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "6be095a42fa25a65c6746d94f0cf8960c99923049df96caf57bf23931aff364e",
+    "part": 7
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "4. PROCESSING TIMELINE\n4.1 Personal Loan (pre-approved): Same day disbursement\n4.2 Personal Loan (standard): 3-5 working days\n4.3 Home Loan: 15-21 working days (subject to legal/technical verification)\n4.4 Car Loan: 2-3 working days after delivery challan\n4.5 Business Loan: 7-10 working days",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "4b4a6a546ed80fbd359acf4c541d9bf0984f3796378d24588f6f7943555ff9a3",
+    "part": 8
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "5. INTEREST RATES (Indicative, subject to RBI policy)\n5.1 Home Loan: 8.5% – 9.5% p.a. (floating, linked to RLLR)\n5.2 Personal Loan: 10.5% – 18% p.a. (based on credit profile)\n5.3 Car Loan: 8.75% – 11% p.a.\n5.4 Education Loan: 8.5% – 12% p.a.\n5.5 Business Loan: 11% – 16% p.a.",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "a9dce0df512ec1948e8d2da107d4d3b27945337a1f6c757ce05a89b3f7239bc9",
+    "part": 9
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "6. REJECTION REASONS & CUSTOMER COMMUNICATION\n6.1 Low credit score: Advise customer to clear dues, avoid new credit, wait 6 months.\n6.2 Insufficient income: Advise add co-applicant or opt for lower loan amount.\n6.3 Document deficiency: Provide specific document list; customer can reapply within 30 days.\n6.4 Negative credit history: Advise seek credit counselling; wait 12 months.\n6.5 All rejection letters must be issued within 3 working days of decision.",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "f42ff31bf87801eb7cc75f9e4ef41f6a9a239ae186fe73189b7b87af6c415962",
+    "part": 10
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "7. FORECLOSURE & PART-PREPAYMENT\n7.1 Floating rate loans: No foreclosure charges (as per RBI directive).\n7.2 Fixed rate personal loans: 2% of outstanding principal.\n7.3 Part-prepayment: Minimum ₹10,000; maximum 3 times per year.\n7.4 No-dues certificate: Issued within 7 working days of final payment.",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "c71e3ef1231f82036d03e4f0548bf24e4b961bbb6d8d322de336f70486a642bc",
+    "part": 11
+  },
+  {
+    "source": "loan_processing_policy.txt",
+    "text": "8. GRIEVANCE REDRESSAL\n8.1 Level 1: Branch manager — resolution within 5 working days.\n8.2 Level 2: Nodal Officer — resolution within 15 working days.\n8.3 Level 3: Banking Ombudsman — if unresolved within 30 days.",
+    "category": "Loan",
+    "kind": "policy",
+    "content_hash": "e6c79399226ce717c626eeebcbda950a399487d072d31c39342797cb007c4c8c",
+    "part": 12
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "REFUND & DISPUTE RESOLUTION POLICY\nVersion 2.3 | Effective: 15-Mar-2024\nIssuing Authority: Head of Customer Experience",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "f3145987023840465225d6d001ea4f238e6cc2e8869c5d0ef27000a2288a42f2",
+    "part": 2
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "1. SCOPE\nThis policy covers disputes related to:\n  - Failed transactions (amount debited, not credited to beneficiary)\n  - Duplicate charges\n  - Merchant disputes (goods/services not received)\n  - ATM cash-not-dispensed complaints\n  - UPI failure reversals",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "ebfe5d0ff9cf3e608b76a1bcd281211a5dde7c96f4677822f5b2b69c45577b42",
+    "part": 3
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "2. AUTO-REVERSAL TIMELINES (RBI Mandate)\n2.1 UPI failed transactions: Auto-reversal within T+1 business day\n2.2 IMPS failed transactions: Auto-reversal within T+1 business day\n2.3 NEFT failed transactions: Auto-reversal within 2 hours on same day / next working day\n2.4 Card declined transactions: Immediate (no amount deducted)\n2.5 ATM cash-not-dispensed: T+5 working days auto-credit (₹100/day penalty if delayed)",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "821e96a2de892064d2ac295faae3a9e017e3476262cee386fe5dcb7d238b1259",
+    "part": 4
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "3. MERCHANT DISPUTE PROCESS\n3.1 Customer raises dispute within 30 days of transaction.\n3.2 Bank raises chargeback with card network within 5 days.\n3.3 Provisional credit within 10 working days (amounts > ₹1,000).\n3.4 If merchant provides valid proof: Chargeback rejected, provisional credit reversed.\n3.5 Final resolution within 45 working days.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "bcc42c92004257d53ecb121691c0204f27aae0c8c330fe566e6f24800779cfec",
+    "part": 5
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "4. REFUND MODES\n4.1 Original payment mode preferred (card refund to card, UPI to source account).\n4.2 NEFT if original mode unavailable.\n4.3 Cheque in exceptional cases (account closed, etc.).\n4.4 No cash refunds above ₹2,000.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "ee9dec7b9136be12695e118e17b61546d4c59ea97ac45e14921c7579b109b075",
+    "part": 6
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "5. ESCALATION MATRIX\n5.1 Frontline Agent: Handle standard disputes (< ₹10,000, < 30 days old).\n5.2 Senior Agent: Disputes ₹10,000–₹1,00,000 or > 30 days.\n5.3 Nodal Officer: > ₹1,00,000 or unresolved after 15 days.\n5.4 Grievance Redressal Officer: Legal notices, media complaints, ombudsman cases.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "422806f09540e4d2fe5107c1b9012b3db591c860ed2d4f5a723a75f0f796db0a",
+    "part": 7
+  },
+  {
+    "source": "refund_dispute_policy.txt",
+    "text": "6. CUSTOMER COMPENSATION\n6.1 If ATM delay > 5 days: ₹100 per day credited automatically.\n6.2 If bank error causes loss: Full amount + 2% per annum interest from transaction date.\n6.3 NEFT/RTGS wrong credit (bank error): Full refund within 2 working days.\n6.4 NACH mandate wrong debit: Refund + ₹500 compensation per incident.",
+    "category": "Fraud",
+    "kind": "policy",
+    "content_hash": "17dc92e77340728bea85f19486591f522ed161ddcac5dc136843292f64f2bc94",
+    "part": 8
+  },
+  {
+    "source": "QA001",
+    "text": "Question: I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?\nAnswer: Report the transaction immediately using the bank's verified official app, website, or the contact number printed on your card or statement. Ask the bank to secure the affected payment instrument and register a dispute. Do not share your OTP, PIN, CVV, password, or remote-access permissions. Any liability assessment, blocking action, provisional credit, or resolution timeline must be confirmed by the bank under its current applicable policy; this reference cannot confirm an individual account outcome.\nRisk: High\nSuggested action: Advise immediate reporting through a verified bank channel and request human fraud-team review; do not claim the card has been blocked.\nPolicy reference: Synthetic training reference; verify current official bank policy and applicable RBI directions.",
+    "category": "Fraud",
+    "kind": "qa",
+    "content_hash": "100b7462c8efdd47ef84a2e2c8a7986d14eb5c71b8213c0039df6cb17b5ef393",
+    "part": 1
+  },
+  {
+    "source": "QA002",
+    "text": "Question: How long does fraud investigation take?\nAnswer: Fraud investigations are completed within 30-45 working days. You will receive updates every 7 days. A provisional credit may be applied within 10 working days for eligible cases.\nRisk: Medium\nSuggested action: Update customer with reference number\nPolicy reference: Fraud Handling Policy §4",
+    "category": "Fraud",
+    "kind": "qa",
+    "content_hash": "cfe066c94646d0fa5b46dec60061a3a9cedb801a3cf558c33e652f3050ad2ab5",
+    "part": 1
+  },
+  {
+    "source": "QA003",
+    "text": "Question: Someone used my OTP to transfer money. Can I get a refund?\nAnswer: If the OTP was shared voluntarily, liability may apply per RBI guidelines. If it was obtained through phishing/vishing, report immediately. Our fraud team will investigate. Account access will be suspended immediately for safety.\nRisk: High\nSuggested action: Suspend account access, escalate to fraud team, advise FIR\nPolicy reference: Fraud Handling Policy §3.2, §6",
+    "category": "Fraud",
+    "kind": "qa",
+    "content_hash": "314c9d5e41a01ae45d9ad136601ed017a14aa05e68c3a36bcc5c3667d57db76e",
+    "part": 1
+  },
+  {
+    "source": "QA004",
+    "text": "Question: Multiple small transactions are showing up that I didn't make\nAnswer: Multiple micro-transactions could indicate card skimming or credential compromise. Your card will be blocked immediately. A new card will be dispatched and a police complaint (FIR) will be filed on your behalf. Please do not use existing card.\nRisk: High\nSuggested action: Block card, dispatch new card, file FIR\nPolicy reference: Fraud Handling Policy §5 High Risk",
+    "category": "Fraud",
+    "kind": "qa",
+    "content_hash": "551d1a05258dca3032a8dc43ea1d466cf14a218c8af06afb73ccf354a1c2f00e",
+    "part": 1
+  },
+  {
+    "source": "QA005",
+    "text": "Question: I received an OTP I didn't request. Is my account safe?\nAnswer: An unrequested OTP could indicate a fraud attempt or SIM swap. Your account has been placed under temporary hold. Please change your mobile banking PIN immediately and visit the nearest branch with ID proof.\nRisk: High\nSuggested action: Suspend account, advise branch visit, reset credentials\nPolicy reference: Fraud Handling Policy §5, §6.2",
+    "category": "Fraud",
+    "kind": "qa",
+    "content_hash": "ac6e1f774d749dbc712ff46f814ba85d1fc318996d70bb3c3d541acded337491",
+    "part": 1
+  },
+  {
+    "source": "QA006",
+    "text": "Question: What is the minimum CIBIL score required for a personal loan?\nAnswer: The minimum CIBIL score for a personal loan is 720. A higher score may qualify you for better interest rates ranging from 10.5% to 18% p.a. If your score is below 720, we recommend clearing existing dues and reapplying after 6 months.\nRisk: Low\nSuggested action: Share eligibility criteria, suggest credit improvement steps\nPolicy reference: Loan Processing Policy §2.2",
+    "category": "Loan",
+    "kind": "qa",
+    "content_hash": "2bba9260f06ca3dcce08148818ef653e0863dd0a6416dabc73dc057264fcfce6",
+    "part": 1
+  },
+  {
+    "source": "QA007",
+    "text": "Question: How long will my home loan take to get approved?\nAnswer: Home loan processing takes 15-21 working days after complete document submission. This includes legal verification of property documents, technical appraisal, and credit assessment. Pre-approved customers may receive faster processing.\nRisk: Low\nSuggested action: Share document checklist, set timeline expectation\nPolicy reference: Loan Processing Policy §4.3",
+    "category": "Loan",
+    "kind": "qa",
+    "content_hash": "c560820b9fe3bb4f3fb470003a951598386c533aeab96a6b58edf682ba7182a7",
+    "part": 1
+  },
+  {
+    "source": "QA008",
+    "text": "Question: Can I foreclose my floating rate home loan without charges?\nAnswer: Yes. As per RBI guidelines, there are no foreclosure charges on floating rate home loans. You only need to pay the outstanding principal plus accrued interest up to the foreclosure date. A no-dues certificate will be issued within 7 working days.\nRisk: Low\nSuggested action: Calculate outstanding amount, process foreclosure request\nPolicy reference: Loan Processing Policy §7.1",
+    "category": "Loan",
+    "kind": "qa",
+    "content_hash": "b731f9d776c1181a05c8b62be9b7c8b40723f4dfd5301983dc14978633b165ed",
+    "part": 1
+  },
+  {
+    "source": "QA009",
+    "text": "Question: My loan application was rejected. What can I do?\nAnswer: A rejection letter with specific reasons will be issued within 3 working days. Common reasons include low credit score, insufficient income, or document deficiency. Based on the reason, we can guide you on adding a co-applicant, improving your credit profile, or reapplying for a lower amount.\nRisk: Low\nSuggested action: Share rejection reasons, provide improvement guidance\nPolicy reference: Loan Processing Policy §6",
+    "category": "Loan",
+    "kind": "qa",
+    "content_hash": "e85a48a05bdccd8af23e0fbff06ad5afbf5aa8d08297636873abfde3ea512cd3",
+    "part": 1
+  },
+  {
+    "source": "QA010",
+    "text": "Question: I lost my job. Can I pause my loan EMIs?\nAnswer: Yes, we have EMI moratorium options. We can evaluate a restructuring request under RBI guidelines. Please visit your nearest branch with employment separation letter. An EMI holiday of up to 3 months may be granted with interest capitalized during the period.\nRisk: High\nSuggested action: Initiate restructuring request, connect to relationship manager\nPolicy reference: Loan Processing Policy — Restructuring clause",
+    "category": "Loan",
+    "kind": "qa",
+    "content_hash": "ded3a154fdb4522f704af51147fdc405c30dcc3c7f37d52567c12af8bb8eab37",
+    "part": 1
+  },
+  {
+    "source": "QA011",
+    "text": "Question: Why is my account restricted? I submitted KYC documents last week.\nAnswer: Documents may be pending verification (typically 48 hours). If submitted online, please also confirm via the branch. If restrictions persist beyond 48 hours, please call our helpline with your complaint reference number for priority processing.\nRisk: Medium\nSuggested action: Check document status, escalate if pending > 48 hours\nPolicy reference: KYC Policy §6.1",
+    "category": "KYC",
+    "kind": "qa",
+    "content_hash": "d39bfdc37b34482dbfaa941916d8468d75a45e8b3a6f93315dc5d0db544aa7de",
+    "part": 1
+  },
+  {
+    "source": "QA012",
+    "text": "Question: My Aadhaar name and bank name don't match. How do I fix this?\nAnswer: A name mismatch requires physical branch visit. Please bring a gazette notification or court affidavit for name correction. Alternatively, submit a written request with supporting documents. The update will be processed within 5 working days.\nRisk: Medium\nSuggested action: Guide to branch, request gazette notification or affidavit\nPolicy reference: KYC Policy §2.1",
+    "category": "KYC",
+    "kind": "qa",
+    "content_hash": "54f16f8bb76c26d835a52a5e41a5dc555b8ee4f3d1bc788e3642a78a902e4bb6",
+    "part": 1
+  },
+  {
+    "source": "QA013",
+    "text": "Question: What documents do I need for KYC?\nAnswer: For individuals: Aadhaar card (mandatory), PAN card (for transactions above ₹50,000), and a recent photograph. For enhanced accounts, additional address proof may be required. NRI customers need a valid passport and overseas address proof.\nRisk: Low\nSuggested action: Share document checklist based on account type\nPolicy reference: KYC Policy §2.1",
+    "category": "KYC",
+    "kind": "qa",
+    "content_hash": "f503eca3258de892bdc3b7db0b25faf4c7a54b5a2c51131038ff9f49872b3168",
+    "part": 1
+  },
+  {
+    "source": "QA014",
+    "text": "Question: How often do I need to update my KYC?\nAnswer: KYC refresh frequency depends on your risk category: High-risk customers every 2 years, Medium-risk every 8 years, Low-risk every 10 years. NRI accounts require annual review. You will receive an advance notification before your KYC expires.\nRisk: Low\nSuggested action: Share KYC review schedule, send reminder\nPolicy reference: KYC Policy §4",
+    "category": "KYC",
+    "kind": "qa",
+    "content_hash": "7bdbb599b221f8ce4b90479044c28f5d07759681fa655330c43ac0f51b17a69b",
+    "part": 1
+  },
+  {
+    "source": "QA015",
+    "text": "Question: I'm locked out of my net banking. How do I regain access?\nAnswer: Net banking access is temporarily suspended after 3 failed login attempts. You can reset access by: (1) Generating new IPIN at ATM, (2) Calling our IVR helpline, or (3) Visiting nearest branch with ID proof. Access is restored immediately upon successful PIN reset.\nRisk: Low\nSuggested action: Guide through IPIN reset steps\nPolicy reference: Account Access Policy",
+    "category": "Account Access",
+    "kind": "qa",
+    "content_hash": "d7e8b233def4c8cc5e3017e59c8052f5c46065d692a491d9be731e3e713861d8",
+    "part": 1
+  },
+  {
+    "source": "QA016",
+    "text": "Question: My salary hasn't been credited even though it's the 5th\nAnswer: Salary delays may be due to employer's payroll batch timing or bank holidays. Please check with your HR/payroll team first. If the employer has processed payment but amount not credited by EOD, raise a complaint and we will trace the NEFT/RTGS transaction.\nRisk: Low\nSuggested action: Advise HR check first, trace NEFT if needed\nPolicy reference: Standard account operations",
+    "category": "Account Access",
+    "kind": "qa",
+    "content_hash": "59128e88775a2d79e0e268a3f7c151ecc9043dd89636503b061394a8b6d89de3",
+    "part": 1
+  },
+  {
+    "source": "QA017",
+    "text": "Question: I got a call from someone claiming to be from the bank asking for my CVV\nAnswer: This is a vishing (voice phishing) attempt. Our bank NEVER asks for CVV, OTP, or PIN over phone or email. Do not share any information. Report this number to our fraud helpline immediately. Your account will be monitored for unusual activity.\nRisk: High\nSuggested action: Alert fraud monitoring, log caller number, advise customer\nPolicy reference: Fraud Handling Policy §8.4",
+    "category": "Fraud",
+    "kind": "qa",
+    "content_hash": "eaf8cfb44e932a5370cd361a064ebcf926ab500e4b161e0a4907257f436dda89",
+    "part": 1
+  },
+  {
+    "source": "QA018",
+    "text": "Question: Can I open a joint account with my spouse?\nAnswer: Yes. Both account holders must visit the branch with PAN, Aadhaar, and passport-size photographs. You can choose the operational mode: Either or Survivor (most common), Former or Survivor, or Jointly. The process takes 1-2 working days.\nRisk: Low\nSuggested action: Guide to branch with checklist\nPolicy reference: Account Opening Policy",
+    "category": "Account Access",
+    "kind": "qa",
+    "content_hash": "479c114cbafcaea0c66659525455c170f3a18ae78f7686556b15ab02b1ba5661",
+    "part": 1
+  },
+  {
+    "source": "QA019",
+    "text": "Question: What is the maximum education loan I can get for studying abroad?\nAnswer: Education loans for overseas studies are available up to ₹40 lakh. A moratorium applies during the study period plus 6 months after course completion. Interest rates range from 8.5% to 12% p.a. Eligible courses include those at recognized universities abroad with admission proof.\nRisk: Low\nSuggested action: Share application checklist, connect to education loan specialist\nPolicy reference: Loan Processing Policy §1.4",
+    "category": "Loan",
+    "kind": "qa",
+    "content_hash": "830ad362b9ff19936e59638ba025813437f78f5391b71945f4eccf8ee84bbc40",
+    "part": 1
+  },
+  {
+    "source": "QA020",
+    "text": "Question: My video KYC keeps failing. What should I do?\nAnswer: V-CIP failures are often due to poor lighting, internet connectivity, or document quality. Try: (1) Use a well-lit area, (2) Ensure stable 4G/WiFi connection, (3) Keep Aadhaar clearly visible. If issues persist, a fresh V-CIP link will be sent, or visit branch for physical KYC.\nRisk: Low\nSuggested action: Re-send V-CIP link, suggest branch as fallback\nPolicy reference: KYC Policy §5",
+    "category": "KYC",
+    "kind": "qa",
+    "content_hash": "80cb22a5ce44c878eb8730d59012ba141bad1c87e5008d18680d2abe2a08ed96",
+    "part": 1
+  },
+  {
+    "source": "GEN001",
+    "text": "Question: How can I contact customer support?\nAnswer: Use the contact options published inside your bank's official mobile application or on the bank's official website. You may also use the customer-care number printed on your bank statement or payment card. Do not rely on phone numbers received from unknown callers, messages, or search advertisements.\nSuggested action: Direct the customer to verified contact details in the official app, website, statement or card.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "047ace26fb9ac77b1196ac50b7b9c201642f4aeda9a5a34a0618f1ef8da6a517",
+    "part": 1
+  },
+  {
+    "source": "GEN002",
+    "text": "Question: What should I do if the banking app is not working?\nAnswer: Check your internet connection, update the app through the official app store, and retry. Never install an app or share credentials from a link sent by an unknown person. If the issue continues, contact support through the bank's official website or app.\nSuggested action: Offer basic troubleshooting and route persistent problems to verified technical support.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "bb7d10634d139169fee041831f1f84cb86002784a6a3849f5da778aa05ea0f1b",
+    "part": 1
+  },
+  {
+    "source": "GEN003",
+    "text": "Question: Where can I find bank service charges and terms?\nAnswer: Check the service-charge schedule and terms published on your bank's official website or request the current schedule through a verified branch or support channel. Charges may vary by account and product.\nSuggested action: Direct the customer to the current official schedule; do not quote unverified fees.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "c2e005dd5b7f92a86928fe935b168d23bf2ffddac4562db150375e69f82bc4aa",
+    "part": 1
+  },
+  {
+    "source": "GEN004",
+    "text": "Question: How can I find the nearest bank branch?\nAnswer: Use the branch locator on the bank's official website or mobile application. Confirm the branch address and working hours before visiting.\nSuggested action: Share the official branch-locator route; do not invent branch addresses or hours.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "62393723570a4f979fee0db6b9f82688a2b43ddeee580df93afaa07eac23a3a9",
+    "part": 1
+  },
+  {
+    "source": "GEN005",
+    "text": "Question: How can I give feedback or raise a general complaint?\nAnswer: Use the grievance or feedback option in the bank's official app or website, or contact a verified branch. Keep the complaint reference number for follow-up. Do not share passwords, PINs, OTPs or CVV values.\nSuggested action: Guide the customer to an official grievance channel and retain the complaint reference.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "6856017793755c2f269fb8de1cfc96da40d9d80460ba3d4be7fe326f33892095",
+    "part": 1
+  },
+  {
+    "source": "GEN006",
+    "text": "Question: What services does a bank generally provide?\nAnswer: Banks commonly provide deposit accounts, payments, cards, loans and customer support. Product availability, eligibility and fees depend on the specific bank and product; consult the bank's current official information.\nSuggested action: Ask which service the customer wants information about and retrieve the corresponding official product information.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "938ce0bf692192f6f0f9e268e61a5243b8708edadfca61e18f40d5ab3e44b7b5",
+    "part": 1
+  },
+  {
+    "source": "GEN007",
+    "text": "Question: How do I update my communication preferences?\nAnswer: Use the profile or service-request section of the bank's official app or website, or contact a verified branch. The available update methods depend on the bank's process.\nSuggested action: Direct the customer to authenticated profile settings or a verified support channel.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "32997b13a62b9e2311c433283998534c928e12c77066de503b329da4ac0b95c3",
+    "part": 1
+  },
+  {
+    "source": "GEN008",
+    "text": "Question: How do I download the bank's mobile application?\nAnswer: Find the application through the official link on the bank's website or by checking the publisher name in the official app store. Avoid APK files or links sent by unknown people.\nSuggested action: Direct the customer to the official website/app-store listing; never provide an unverified download link.",
+    "category": "General",
+    "kind": "faq",
+    "content_hash": "76d716b05c43b413c08dc277a00dca8659e2e5acf45edc59c35b4060c7c108ab",
+    "part": 1
+  },
+  {
+    "source": "TKT-10001",
+    "text": "Customer issue: I see a transaction of ₹999 I didn't make on 25-Apr-2023\nResolution: Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT126225). Refund initiated within 7-10 working days after investigation.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "b9a7e22d4b8ada89d09be15054f47c2c02df4937ad1c13e430f454569133efab",
+    "part": 1
+  },
+  {
+    "source": "TKT-10002",
+    "text": "Customer issue: I see a transaction of ₹500 I didn't make on 16-Sep-2023\nResolution: Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT131244). Refund initiated within 7-10 working days after investigation.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "d192e46077bf11ef31da18ebad4fe88e80af258220ebd743f2b4967b5a8a5775",
+    "part": 1
+  },
+  {
+    "source": "TKT-10003",
+    "text": "Customer issue: I see a transaction of ₹25,000 I didn't make on 24-Dec-2023\nResolution: Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT391704). Refund initiated within 7-10 working days after investigation.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "b661cdc2178a1440c46dd09a1a3fc6869055b129c6ae400c89ee77bee6cdf483",
+    "part": 1
+  },
+  {
+    "source": "TKT-10004",
+    "text": "Customer issue: I see a transaction of ₹999 I didn't make on 16-May-2023\nResolution: Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT476417). Refund initiated within 7-10 working days after investigation.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "9adf1453f68c19263f5387bd8201a469461e6c2985bf88f6b98f47abbbc42928",
+    "part": 1
+  },
+  {
+    "source": "TKT-10005",
+    "text": "Customer issue: I see a transaction of ₹25,000 I didn't make on 24-Jan-2023\nResolution: Unauthorized transaction reported on account. Card blocked immediately. Dispute raised (Ref #TKT479201). Refund initiated within 7-10 working days after investigation.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "987ee988027db5e928ddd8618e3289e3b78c44d29bfd706ac3d26ec64440ff55",
+    "part": 1
+  },
+  {
+    "source": "TKT-10006",
+    "text": "Customer issue: There's an ATM withdrawal of ₹5,000 from Bangalore but I'm in Ahmedabad\nResolution: Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "c255bf466d7a8b90e7a2ff6f10612cf5ba5b2058c587b0646d24d3fca7d241f8",
+    "part": 1
+  },
+  {
+    "source": "TKT-10007",
+    "text": "Customer issue: There's an ATM withdrawal of ₹7,500 from Hyderabad but I'm in Chandigarh\nResolution: Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "b32e3ffd7d8b9bfb8a6d14cf557cc9cb1a6a06451e6e94c701367c570b3e9a36",
+    "part": 1
+  },
+  {
+    "source": "TKT-10008",
+    "text": "Customer issue: There's an ATM withdrawal of ₹2,000 from Hyderabad but I'm in Jaipur\nResolution: Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "3e2c0561fd833f3542723da058edbb4e5d7a4089eb19e768fda1a6a9fa9974e7",
+    "part": 1
+  },
+  {
+    "source": "TKT-10009",
+    "text": "Customer issue: There's an ATM withdrawal of ₹15,000 from Hyderabad but I'm in Chandigarh\nResolution: Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "7b640a62c5c2ac2db345c90e963bd1b45c1840ff9a8d7a2c26ec99ea37410315",
+    "part": 1
+  },
+  {
+    "source": "TKT-10010",
+    "text": "Customer issue: There's an ATM withdrawal of ₹500 from Hyderabad but I'm in Ahmedabad\nResolution: Location mismatch confirmed. ATM transaction flagged. Temporary hold placed on debit card. Branch visit requested with ID for card replacement.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "bb07d9e814c500917228cb4248407c48315a04222428e1a1ebe89e061f6ef08c",
+    "part": 1
+  },
+  {
+    "source": "TKT-10011",
+    "text": "Customer issue: I received an OTP but never requested it\nResolution: OTP triggered without user action — possible phishing or SIM swap attempt. Account access temporarily suspended. Customer advised to contact nearest branch.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "e85b2ba035cce5020d83e42c62bc17ecaf9a44a2e982b734fe45d8f477599c40",
+    "part": 1
+  },
+  {
+    "source": "TKT-10016",
+    "text": "Customer issue: My card was charged ₹999 by an unknown merchant\nResolution: Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹999 applied. Merchant notified for chargeback.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "597b2a77328bbf6a4c6c7012206869f1efc6b274b3146d99cf2f740b2bdd33a8",
+    "part": 1
+  },
+  {
+    "source": "TKT-10017",
+    "text": "Customer issue: My card was charged ₹500 by an unknown merchant\nResolution: Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹500 applied. Merchant notified for chargeback.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "042bac5e24d95027c2767d1ca790e7bea4d9f4a959bda40ccf6441085e39ffd2",
+    "part": 1
+  },
+  {
+    "source": "TKT-10018",
+    "text": "Customer issue: My card was charged ₹25,000 by an unknown merchant\nResolution: Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹25,000 applied. Merchant notified for chargeback.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "09cc5760030b3edbe52780d63cb18ecc4e47bc6cce2caf0e90d3f28538b0d6c5",
+    "part": 1
+  },
+  {
+    "source": "TKT-10020",
+    "text": "Customer issue: My card was charged ₹15,000 by an unknown merchant\nResolution: Merchant identified as third-party aggregator. Charge disputed. Provisional credit of ₹15,000 applied. Merchant notified for chargeback.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "c53c8c576a86a6cb8b200d69217adac3a0ec1eb713648819a9b2a6eb98965ef9",
+    "part": 1
+  },
+  {
+    "source": "TKT-10021",
+    "text": "Customer issue: I got a message that ₹15,000 was debited but I didn't shop\nResolution: SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "b618d673bac5481349875c85c04fa8892c756c42769f216e782c8194d386c7f8",
+    "part": 1
+  },
+  {
+    "source": "TKT-10022",
+    "text": "Customer issue: I got a message that ₹7,500 was debited but I didn't shop\nResolution: SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "19d5cf8bf070c95fbc89840528019dfef656d53e162e85a9e73ba257d3b3a1f6",
+    "part": 1
+  },
+  {
+    "source": "TKT-10023",
+    "text": "Customer issue: I got a message that ₹3,500 was debited but I didn't shop\nResolution: SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "9df662376d24eb85a6f81c9f71422614f742d9f0d5f181f804660a5633797248",
+    "part": 1
+  },
+  {
+    "source": "TKT-10024",
+    "text": "Customer issue: I got a message that ₹1,500 was debited but I didn't shop\nResolution: SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "62c94729709a49b26f044a39f57c5cb433062d4153df3fbcfa3d25e4f97377ff",
+    "part": 1
+  },
+  {
+    "source": "TKT-10025",
+    "text": "Customer issue: I got a message that ₹25,000 was debited but I didn't shop\nResolution: SMS alert verified in system. Transaction traced to recurring subscription. Customer advised to cancel subscription or raise dispute.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "77821dc4fe96e121de909fd4b0be66c30dd162d888977a93214d32b32be4eec6",
+    "part": 1
+  },
+  {
+    "source": "TKT-10026",
+    "text": "Customer issue: Multiple small transactions from my account I don't recognize\nResolution: Pattern of micro-transactions detected — possible card skimming. Card blocked. New card dispatched. FIR lodged on behalf of customer.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "285bd2e52dc5b3a12207c287108b945121115192a6a91709aa69d758539aefc0",
+    "part": 1
+  },
+  {
+    "source": "TKT-10031",
+    "text": "Customer issue: Someone used my credit card online without my knowledge\nResolution: Card-not-present fraud detected. Credit card blocked. Dispute filed. Refund processed in 5-7 days after merchant response.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "b53efb526490e1a600de8a454b3fb2ea499da81dcd181ee81fe98f51a226f9eb",
+    "part": 1
+  },
+  {
+    "source": "TKT-10036",
+    "text": "Customer issue: I found a duplicate charge of ₹999 on my statement\nResolution: Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "6c26af1da49dfbd651db9ba50ba5290a5e8ac5f28fd4320b13110c649e92309a",
+    "part": 1
+  },
+  {
+    "source": "TKT-10037",
+    "text": "Customer issue: I found a duplicate charge of ₹25,000 on my statement\nResolution: Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "be56e60dcfc39be278ec5a73e224e20aa010f4925da7d2e8e2ce87c6237e13e2",
+    "part": 1
+  },
+  {
+    "source": "TKT-10038",
+    "text": "Customer issue: I found a duplicate charge of ₹2,000 on my statement\nResolution: Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "c2904f7d2998917238a3f5bc4648c8456873550657385dd8d3c100e2f99d42b5",
+    "part": 1
+  },
+  {
+    "source": "TKT-10039",
+    "text": "Customer issue: I found a duplicate charge of ₹7,500 on my statement\nResolution: Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "03daf63ffd536f503f8ebf359c26e64972f96c38f3ec236d980e14296c392255",
+    "part": 1
+  },
+  {
+    "source": "TKT-10040",
+    "text": "Customer issue: I found a duplicate charge of ₹1,500 on my statement\nResolution: Duplicate charge confirmed by payment processor. Full refund credited to account within 3 business days.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "a9cd7120189e5081e52ff34f1702e00521ac262bd3a4b06b22af4742cb32fd37",
+    "part": 1
+  },
+  {
+    "source": "TKT-10041",
+    "text": "Customer issue: I never signed up for this subscription but ₹5,000 is charged monthly\nResolution: Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "467ca32cc5c9572dd51c9d3982f36b90f56ec0217053825684cf0dc7bb2d33c5",
+    "part": 1
+  },
+  {
+    "source": "TKT-10042",
+    "text": "Customer issue: I never signed up for this subscription but ₹25,000 is charged monthly\nResolution: Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "94efeff0fbc7be1534ecd97beea4a1ad7779bb6708efbd76da97774e52b18aba",
+    "part": 1
+  },
+  {
+    "source": "TKT-10043",
+    "text": "Customer issue: I never signed up for this subscription but ₹999 is charged monthly\nResolution: Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "a2d157bb77c435df277e5b72ecb31e67dc0104854d724465449ff3da73755e64",
+    "part": 1
+  },
+  {
+    "source": "TKT-10044",
+    "text": "Customer issue: I never signed up for this subscription but ₹500 is charged monthly\nResolution: Recurring mandate identified. Mandate cancelled. Last 3 months of charges refunded. Customer informed of opt-out process.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "7719c6c66a37f1248bb85cdb420f03fb1444126c2c2d4cc3a869ebda707c9311",
+    "part": 1
+  },
+  {
+    "source": "TKT-10046",
+    "text": "Customer issue: My UPI ID was used to transfer money without my consent\nResolution: UPI transaction flagged. Complaint raised with NPCI. Account temporarily restricted. Customer advised to change UPI PIN immediately.",
+    "category": "Fraud",
+    "kind": "ticket",
+    "content_hash": "2c72ad3f78b35e20cfc6024a7ce2af49951e1796570a25ec6c28fd7937b34ab5",
+    "part": 1
+  },
+  {
+    "source": "TKT-10051",
+    "text": "Customer issue: What is the status of my home loan application #TKT128276?\nResolution: Loan application #TKT128276 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "253da67e6a0b37b9e9d31b8949d2c2dec8fac66e76fb3998c13aacbab6f58c0d",
+    "part": 1
+  },
+  {
+    "source": "TKT-10052",
+    "text": "Customer issue: What is the status of my home loan application #TKT497519?\nResolution: Loan application #TKT497519 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "5a1f2977bf836394473d33057ad4e07784934db6690469738512d05fdbe91476",
+    "part": 1
+  },
+  {
+    "source": "TKT-10053",
+    "text": "Customer issue: What is the status of my home loan application #TKT593152?\nResolution: Loan application #TKT593152 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "f7e5590fdcd16ddb76a6016aa8168d6fac86b77b127dbecec9d89d67cdef0768",
+    "part": 1
+  },
+  {
+    "source": "TKT-10054",
+    "text": "Customer issue: What is the status of my home loan application #TKT979995?\nResolution: Loan application #TKT979995 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "6d818bdbd4606bf7e77cb60b242ca22306eb081d963a9ffe4881a2ae0f37c438",
+    "part": 1
+  },
+  {
+    "source": "TKT-10055",
+    "text": "Customer issue: What is the status of my home loan application #TKT904150?\nResolution: Loan application #TKT904150 is under credit appraisal. Verification of property documents pending. Expected decision within 5 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "40861b5b2134dff40e316acfb599af8203af0aab1a372f4d39e01748297906e4",
+    "part": 1
+  },
+  {
+    "source": "TKT-10056",
+    "text": "Customer issue: My personal loan was approved but I haven't received the amount\nResolution: Loan disbursement scheduled. Delay due to NACH mandate registration. Amount to be credited within 48 hours.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "eafdfe1ba6f14308d8f84bd7cbc8748903e41416fe05c3dd119668795b7cf79d",
+    "part": 1
+  },
+  {
+    "source": "TKT-10061",
+    "text": "Customer issue: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (540). Recommended: clear existing dues, re-apply after 6 months.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "f3918f5f32c6f6620f2ae0f11516a09184ffc5a942c8d3fc343934b949e677e7",
+    "part": 1
+  },
+  {
+    "source": "TKT-10062",
+    "text": "Customer issue: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (634). Recommended: clear existing dues, re-apply after 6 months.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "c398b54ea79a12e32125cd4d417d75cd9b758a588ab902db1d541e9751360a7a",
+    "part": 1
+  },
+  {
+    "source": "TKT-10063",
+    "text": "Customer issue: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (525). Recommended: clear existing dues, re-apply after 6 months.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "2c5d44c90758eb053e0baace34c32ab8ca97386ab0bd655263800838622daff3",
+    "part": 1
+  },
+  {
+    "source": "TKT-10064",
+    "text": "Customer issue: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (640). Recommended: clear existing dues, re-apply after 6 months.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "f171f243a6f660f64ce3a1dd2c33872089a1f20d598ee31d31543922c2997494",
+    "part": 1
+  },
+  {
+    "source": "TKT-10065",
+    "text": "Customer issue: Why was my loan application rejected?\nResolution: Application reviewed. Rejection due to low CIBIL score (480). Recommended: clear existing dues, re-apply after 6 months.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "2238693ed532bbc701e230e4d82db0433bddfc6c8dd8e49d36e9ab10b7766b6b",
+    "part": 1
+  },
+  {
+    "source": "TKT-10066",
+    "text": "Customer issue: I applied for a business loan 3 weeks ago and heard nothing\nResolution: Application under enhanced due diligence. Additional documents requested via email. Please submit GST returns for last 2 years.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "7580915bead64f6cd89762633758471d32d5110a11dcfcaf62a3cb6c3175ed11",
+    "part": 1
+  },
+  {
+    "source": "TKT-10071",
+    "text": "Customer issue: Can I get an education loan for my child?\nResolution: Education loan schemes available for recognized institutions. Loan up to ₹20L for domestic courses. Connect to nearest branch for application.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "e737b45611253e0c51776a6611c063e9386e7d879be2a7882b3615fdb69209d0",
+    "part": 1
+  },
+  {
+    "source": "TKT-10076",
+    "text": "Customer issue: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹15,000 to be refunded within 3 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "c7f20462fd4aa49c5f4146fd06f8f4a8fc365a9e965aa31da3bcd588f8b29093",
+    "part": 1
+  },
+  {
+    "source": "TKT-10077",
+    "text": "Customer issue: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹2,000 to be refunded within 3 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "3a3e491ec22f2722b5f51674af526b6b184db37e03aaaeb3583147837364330a",
+    "part": 1
+  },
+  {
+    "source": "TKT-10079",
+    "text": "Customer issue: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹5,000 to be refunded within 3 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "03f5072e1117ca73e1dc4e648e0f21be83f712c656daef89258ae68e02095d34",
+    "part": 1
+  },
+  {
+    "source": "TKT-10080",
+    "text": "Customer issue: My EMI was deducted twice this month\nResolution: Duplicate EMI deduction confirmed. Extra amount of ₹10,000 to be refunded within 3 working days.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "046fc5f0f0922218440b6b0276418e791f93735bf8b62d54b83a410c7e446f0d",
+    "part": 1
+  },
+  {
+    "source": "TKT-10081",
+    "text": "Customer issue: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹500. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "bcd8f5034ed6b4ba11c7068ffdc543950160dad327f23ab17b92310954173f03",
+    "part": 1
+  },
+  {
+    "source": "TKT-10082",
+    "text": "Customer issue: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹3,500. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "2a22321ae1342c9b6567893a074638ac68aaca0eccfc6ff5aa114f4810373b94",
+    "part": 1
+  },
+  {
+    "source": "TKT-10083",
+    "text": "Customer issue: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹15,000. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "ba2fb8ac594aaaece78f55fc03b1d724825d94a4e581d7961475e5936a30d958",
+    "part": 1
+  },
+  {
+    "source": "TKT-10085",
+    "text": "Customer issue: I want to foreclose my car loan\nResolution: Foreclosure request received. Outstanding principal: ₹25,000. Foreclosure charges: 2% of outstanding. No-dues certificate issued upon full payment.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "58819c7be820d99c3354ae71cf4f546741a9ce5c938ae89280a4b5a36b390966",
+    "part": 1
+  },
+  {
+    "source": "TKT-10086",
+    "text": "Customer issue: My loan top-up request has been pending for 2 weeks\nResolution: Top-up application under review. Income documents pending verification. Customer to submit latest 3-month salary slips.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "0080f8ed31ea2d3c28b0cf0809c270872fd45697dd73fe866956b4eda8e6e588",
+    "part": 1
+  },
+  {
+    "source": "TKT-10091",
+    "text": "Customer issue: Interest rate on my loan seems higher than agreed\nResolution: Loan agreement reviewed. Rate of interest matches agreed terms. Variation due to MCLR reset — customer informed as per RBI guidelines.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "fe3abc6bdedb6151d2ca31d7ae710fe23b0dce954e2755121c2975d7317bab2e",
+    "part": 1
+  },
+  {
+    "source": "TKT-10096",
+    "text": "Customer issue: I want to restructure my loan due to job loss\nResolution: Moratorium request initiated under RBI COVID restructuring guidelines. EMI holiday of 3 months granted. Interest capitalised during moratorium period.",
+    "category": "Loan",
+    "kind": "ticket",
+    "content_hash": "6d0bbc1b6691025254471c479e2199fd4ed1aaec573df4a061e35c8c14c0e406",
+    "part": 1
+  },
+  {
+    "source": "TKT-10101",
+    "text": "Customer issue: My account is frozen because of KYC but I submitted documents\nResolution: Documents received but not yet verified. Account unfreezing expected within 48 hours. Customer to re-submit Aadhaar and PAN via net banking portal.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "7fd9e8cebd86d0a68eb51a73302828351b0647a7869844b53cf2f16f17d40aea",
+    "part": 1
+  },
+  {
+    "source": "TKT-10106",
+    "text": "Customer issue: I can't complete video KYC — the link keeps failing\nResolution: Video KYC link re-sent to registered mobile. Alternatively, visit branch with original Aadhaar and PAN.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "77062bb1575bbf108f7bbc9bd990803cc4b007af3e86f567ee2a075187c87c0e",
+    "part": 1
+  },
+  {
+    "source": "TKT-10111",
+    "text": "Customer issue: Why is my KYC showing as incomplete even after Aadhaar update?\nResolution: Aadhaar-bank linkage verification pending at UIDAI. Manual KYC process initiated. Customer to submit Form 60/61 if PAN not available.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "82d3ecd44d71b4e9c7fd7586536913abfa15516367abfc874b957165d6af895f",
+    "part": 1
+  },
+  {
+    "source": "TKT-10116",
+    "text": "Customer issue: I updated my address but KYC is still showing old address\nResolution: Address update request in processing queue. Physical verification of new address to be done by field officer. ETA: 3-5 working days.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "ef88dd4ba1ac4a838c2eddc9dcda330d1f2137ce7c041a840028f64e93a1427f",
+    "part": 1
+  },
+  {
+    "source": "TKT-10121",
+    "text": "Customer issue: My NRI account KYC is expiring next month\nResolution: NRI KYC renewal initiated. Customer to submit valid passport copy, overseas address proof, and FEMA declaration.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "c0261f45346c35364a3c807086d0346f87278a671cada8aa65b20201b7c3599c",
+    "part": 1
+  },
+  {
+    "source": "TKT-10126",
+    "text": "Customer issue: My company account KYC documents were submitted but account is still restricted\nResolution: Corporate KYC under compliance review. Board resolution and latest MCA filings required. Account to be unblocked within 5 working days.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "ab4d0061d51b5d75bd9d7ae9f0a25149c98ae64eeb765073784bb7b083bff339",
+    "part": 1
+  },
+  {
+    "source": "TKT-10131",
+    "text": "Customer issue: I can't link my Aadhaar due to name mismatch\nResolution: Name mismatch between bank records and Aadhaar identified. Branch visit required with gazette notification or court affidavit for name correction.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "0eb5b02d95fff334d838a644c8ff803ea3b64c04bd925f1e9401f911c86aea1a",
+    "part": 1
+  },
+  {
+    "source": "TKT-10136",
+    "text": "Customer issue: Why is my account marked as dormant?\nResolution: Account dormant due to no transactions in 24 months. Reactivation requires KYC re-submission and minimum transaction at branch.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "88352b81093cccc8d81e7e7a996b9adc010a0e345ec42b7cfc85bd955415b68c",
+    "part": 1
+  },
+  {
+    "source": "TKT-10141",
+    "text": "Customer issue: My PAN verification is failing on net banking\nResolution: PAN verification failure traced to Income Tax database discrepancy. Customer advised to visit nearest Income Tax office to rectify mismatch.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "09dfe15a6b7b60a28f53cff1fa4a063472f5adbd3054553f1418e80e08695c0f",
+    "part": 1
+  },
+  {
+    "source": "TKT-10146",
+    "text": "Customer issue: I need to update my mobile number for KYC\nResolution: Mobile number update request received. OTP sent to old number for confirmation. If old number unavailable, branch visit with ID proof required.",
+    "category": "KYC",
+    "kind": "ticket",
+    "content_hash": "316a06456ad4c628647102478f8c446995d639dc16274d8980cd65c20667a782",
+    "part": 1
+  },
+  {
+    "source": "TKT-10151",
+    "text": "Customer issue: I'm unable to login to my net banking account\nResolution: Net banking access suspended after 3 failed login attempts. Account unlocked. New IPIN to be generated via ATM or branch.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "e0360be5721fe95ac50307ec476583ae79fac320b5eb520149d4bdc4156d3bfa",
+    "part": 1
+  },
+  {
+    "source": "TKT-10156",
+    "text": "Customer issue: My account is showing negative balance but I didn't overdraw\nResolution: Negative balance due to system fee applied at month-end. Reversal processed. Customer opted out of overdraft facility.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "9a839baa322aa220ce612bd13f8b6cd95d55221863f8637d43e7f693df8b9580",
+    "part": 1
+  },
+  {
+    "source": "TKT-10161",
+    "text": "Customer issue: I forgot my ATM PIN and can't reset it online\nResolution: ATM PIN reset link sent to registered email. Alternatively, regenerate PIN via IVR by pressing *2 after balance enquiry.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "346dbb726c4f2fe36bd9a5224c0dfe253c3c6140018f9bba423f6d7b6676178e",
+    "part": 1
+  },
+  {
+    "source": "TKT-10166",
+    "text": "Customer issue: My salary credit is delayed by 3 days\nResolution: Employer's payroll batch delayed — affecting multiple accounts. Salary credited. Customer advised to contact HR for future delays.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "302c2a25da59875e2acd5f1f88ef4e7521b13069dfac3930df3c00dd14dd1fd7",
+    "part": 1
+  },
+  {
+    "source": "TKT-10171",
+    "text": "Customer issue: I need to close my account but there are pending charges\nResolution: Account closure request received. Pending charges: ₹5,000. Statement emailed. Account will be closed after charge settlement within 7 days.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "f8664d9765e903ce9b14175a6aef66f069a8fd229693291ccf2ec8bdcf1f2ff1",
+    "part": 1
+  },
+  {
+    "source": "TKT-10172",
+    "text": "Customer issue: I need to close my account but there are pending charges\nResolution: Account closure request received. Pending charges: ₹10,000. Statement emailed. Account will be closed after charge settlement within 7 days.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "d11fd85f67bd514257451c2fa6783acb9c46e0f8c8c73ee5ffe60237738de138",
+    "part": 1
+  },
+  {
+    "source": "TKT-10174",
+    "text": "Customer issue: I need to close my account but there are pending charges\nResolution: Account closure request received. Pending charges: ₹3,500. Statement emailed. Account will be closed after charge settlement within 7 days.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "08d3121c505642c01b8a52e2fd62c2fc419f9375213648eeec4d031a8370a831",
+    "part": 1
+  },
+  {
+    "source": "TKT-10176",
+    "text": "Customer issue: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹25,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "30fbf4115b9f762d980c48147bcfc25dc1d961555c3f376867f10a72bf9123ab",
+    "part": 1
+  },
+  {
+    "source": "TKT-10177",
+    "text": "Customer issue: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹3,500 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "f278abc33595e9df9282e39c00d7d3692b7c6e53e0ac23958c4678b8533a58b1",
+    "part": 1
+  },
+  {
+    "source": "TKT-10179",
+    "text": "Customer issue: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹10,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "ed6e843a27798872ccd6b597e85b15109ec0011d890cd2cab130dd8a62e1dcd6",
+    "part": 1
+  },
+  {
+    "source": "TKT-10180",
+    "text": "Customer issue: My fixed deposit matured but amount not credited\nResolution: FD maturity amount of ₹15,000 queued for credit. Delay due to bank holiday. Amount to be credited next working day with applicable interest.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "a37e91417a81927dde890774c5be6f787350a0405424c8b2bb2765035380f0c7",
+    "part": 1
+  },
+  {
+    "source": "TKT-10181",
+    "text": "Customer issue: I want to add my wife as a joint account holder\nResolution: Joint account request initiated. Both holders to visit branch with PAN, Aadhaar, and photographs for mandate form signing.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "d9fc352a54a553962da158e9ee8259b334fbc5fc3240b3e37acf4086da06f6b4",
+    "part": 1
+  },
+  {
+    "source": "TKT-10186",
+    "text": "Customer issue: My cheque was returned even though I had sufficient balance\nResolution: Cheque return investigated. Signature mismatch detected. New cheque book issued. Customer advised to submit fresh signature card at branch.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "0c382fb91edb77ff408449b2bcf0df0092709229896e6fe450a6d11e2227ad10",
+    "part": 1
+  },
+  {
+    "source": "TKT-10191",
+    "text": "Customer issue: Why was my NEFT transfer delayed?\nResolution: NEFT transfer queued in last batch of the day. Amount credited next working day. Customer informed of NEFT cut-off timings.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "91c248fe9889c2e614ae9e2012d4d8a4409f5a57402c466e340180aaf4263e17",
+    "part": 1
+  },
+  {
+    "source": "TKT-10196",
+    "text": "Customer issue: I can't see my recent transactions in the app\nResolution: App sync issue identified. Cache cleared from backend. Customer advised to log out and log back in. Transactions visible after refresh.",
+    "category": "Account Access",
+    "kind": "ticket",
+    "content_hash": "fde0c736b3d67b330408eb9097732985e60cfe14e85df10cd2bffe69e4734eaf",
+    "part": 1
+  }
+]

@@ -1,0 +1,5 @@
+query_id,query,expected_source_ids,reviewed_response,all_factual_claims_supported,answers_question,contains_unsupported_claims,reviewer_notes
+QA001,"I noticed an unauthorized transaction of ₹15,000 on my account. What should I do?",QA001,,,,,
+QA006,"What is the minimum CIBIL score required for a personal loan?",QA006,,,,,
+QA011,"Why is my account restricted? I submitted KYC documents last week.",QA011,,,,,
+QA013,"What documents do I need for KYC?",QA013,,,,,
