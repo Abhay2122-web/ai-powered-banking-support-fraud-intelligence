@@ -1,96 +1,96 @@
 {
   "evaluation": "grouped holdout on unique normalized query templates",
-  "model": "Word TF-IDF + Logistic Regression",
-  "original_rows": 240,
-  "synthetic_general_examples_added": 20,
-  "synthetic_account_access_examples_added": 20,
-  "note": "General examples are curated synthetic examples added because the supplied ticket dataset contains no General category.",
-  "exact_unique_queries": 106,
-  "unique_normalized_templates": 87,
+  "model": "Word + Character TF-IDF + Logistic Regression",
+  "original_rows": 340,
+  "synthetic_general_examples_added": 40,
+  "synthetic_account_access_examples_added": 40,
+  "note": "The dataset includes supplementary synthetic examples. Results should not be interpreted as real-world banking performance without independent real-world validation.",
+  "exact_unique_queries": 206,
+  "unique_normalized_templates": 187,
   "duplicate_rows_excluded_from_training_weight": 153,
-  "train_templates": 65,
-  "test_templates": 22,
-  "accuracy": 0.7727272727272727,
+  "train_templates": 140,
+  "test_templates": 47,
+  "accuracy": 0.9787234042553191,
   "classification_report": {
     "Account Access": {
-      "precision": 0.7,
-      "recall": 0.875,
-      "f1-score": 0.7777777777777778,
-      "support": 8.0
+      "precision": 1.0,
+      "recall": 0.9230769230769231,
+      "f1-score": 0.96,
+      "support": 13.0
     },
     "Fraud/Unauthorized": {
-      "precision": 1.0,
-      "recall": 0.5,
-      "f1-score": 0.6666666666666666,
-      "support": 4.0
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 9.0
     },
     "General": {
       "precision": 1.0,
-      "recall": 0.8,
-      "f1-score": 0.8888888888888888,
-      "support": 5.0
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
     },
     "KYC": {
       "precision": 1.0,
-      "recall": 0.6666666666666666,
-      "f1-score": 0.8,
-      "support": 3.0
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
     },
     "Loan": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1-score": 0.6666666666666666,
-      "support": 2.0
+      "f1-score": 1.0,
+      "support": 7.0
     },
-    "accuracy": 0.7727272727272727,
+    "accuracy": 0.9787234042553191,
     "macro avg": {
-      "precision": 0.8400000000000001,
-      "recall": 0.7683333333333333,
-      "f1-score": 0.7599999999999999,
-      "support": 22.0
+      "precision": 0.9800000000000001,
+      "recall": 0.9846153846153847,
+      "f1-score": 0.9814736842105262,
+      "support": 47.0
     },
     "weighted avg": {
-      "precision": 0.8454545454545456,
-      "recall": 0.7727272727272727,
-      "f1-score": 0.7757575757575758,
-      "support": 22.0
+      "precision": 0.9808510638297873,
+      "recall": 0.9787234042553191,
+      "f1-score": 0.9788577827547592,
+      "support": 47.0
     }
   },
   "confusion_matrix": [
     [
-      7,
-      0,
-      0,
-      0,
-      1
-    ],
-    [
-      1,
-      2,
-      0,
-      0,
-      1
-    ],
-    [
+      12,
       1,
       0,
-      4,
       0,
       0
     ],
     [
-      1,
+      0,
+      9,
       0,
       0,
-      2,
+      0
+    ],
+    [
+      0,
+      0,
+      10,
+      0,
       0
     ],
     [
       0,
       0,
       0,
+      8,
+      0
+    ],
+    [
       0,
-      2
+      0,
+      0,
+      0,
+      7
     ]
   ],
   "labels": [
@@ -101,56 +101,52 @@
     "Loan"
   ],
   "group_counts_by_category": {
-    "Account Access": 30,
-    "Fraud/Unauthorized": 17,
-    "General": 20,
-    "KYC": 10,
-    "Loan": 10
+    "Account Access": 50,
+    "Fraud/Unauthorized": 37,
+    "General": 40,
+    "KYC": 30,
+    "Loan": 30
   },
   "test_template_examples": [
+    {
+      "category": "Loan",
+      "query": "My loan account shows an overdue installment incorrectly"
+    },
+    {
+      "category": "KYC",
+      "query": "My address proof was rejected during verification"
+    },
+    {
+      "category": "KYC",
+      "query": "Why is my KYC showing as incomplete even after Aadhaar update?"
+    },
+    {
+      "category": "General",
+      "query": "How do I register a complaint about customer service"
+    },
+    {
+      "category": "Account Access",
+      "query": "My mobile application signed me out and will not let me back in"
+    },
+    {
+      "category": "Account Access",
+      "query": "My password reset link is not working for net banking"
+    },
+    {
+      "category": "General",
+      "query": "Where can I find the latest service charges?"
+    },
     {
       "category": "Account Access",
       "query": "My net banking account is locked after failed attempts"
     },
     {
-      "category": "General",
-      "query": "What services does the bank provide?"
-    },
-    {
-      "category": "General",
-      "query": "How do I give feedback about the service?"
+      "category": "Fraud/Unauthorized",
+      "query": "I see a transaction of \u20b925,000 I didn't make on 24-Dec-2023"
     },
     {
       "category": "Account Access",
-      "query": "How can I reset my banking password?"
-    },
-    {
-      "category": "KYC",
-      "query": "My company account KYC documents were submitted but account is still restricted"
-    },
-    {
-      "category": "KYC",
-      "query": "I can't complete video KYC \u2014 the link keeps failing"
-    },
-    {
-      "category": "Fraud/Unauthorized",
-      "query": "I received an OTP but never requested it"
-    },
-    {
-      "category": "Account Access",
-      "query": "I cannot log in to my bank account"
-    },
-    {
-      "category": "Fraud/Unauthorized",
-      "query": "I found a duplicate charge of \u20b9999 on my statement"
-    },
-    {
-      "category": "Fraud/Unauthorized",
-      "query": "I got a message that \u20b915,000 was debited but I didn't shop"
-    },
-    {
-      "category": "Account Access",
-      "query": "I want to add my wife as a joint account holder"
+      "query": "My account login is temporarily disabled"
     },
     {
       "category": "Account Access",
@@ -158,23 +154,23 @@
     },
     {
       "category": "Account Access",
-      "query": "I cannot access my account through the mobile app"
+      "query": "My banking password reset request is unsuccessful"
     },
     {
-      "category": "KYC",
-      "query": "I need to update my mobile number for KYC"
-    },
-    {
-      "category": "Loan",
-      "query": "My personal loan was approved but I haven't received the amount"
+      "category": "Fraud/Unauthorized",
+      "query": "There's an ATM withdrawal of \u20b92,000 from Hyderabad but I'm in Jaipur"
     },
     {
       "category": "General",
-      "query": "How do I change my preferred language?"
+      "query": "What are the available customer support channels"
     },
     {
-      "category": "Loan",
-      "query": "I applied for a business loan 3 weeks ago and heard nothing"
+      "category": "General",
+      "query": "Does the bank provide mobile banking services"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "Someone used my credit card online without my knowledge"
     },
     {
       "category": "Account Access",
@@ -182,19 +178,123 @@
     },
     {
       "category": "Fraud/Unauthorized",
-      "query": "I never signed up for this subscription but \u20b95,000 is charged monthly"
+      "query": "I see a transaction of \u20b9500 I didn't make on 16-Sep-2023"
     },
     {
-      "category": "General",
-      "query": "Where can I find information about service availability?"
-    },
-    {
-      "category": "General",
-      "query": "What should I do if the banking app is not loading?"
+      "category": "Fraud/Unauthorized",
+      "query": "An ATM withdrawal appears from a location I never visited"
     },
     {
       "category": "Account Access",
-      "query": "My password reset link is not working for net banking"
+      "query": "I am having trouble accessing online banking services"
+    },
+    {
+      "category": "Loan",
+      "query": "I have not received my loan account number"
+    },
+    {
+      "category": "KYC",
+      "query": "My NRI account KYC is expiring next month"
+    },
+    {
+      "category": "General",
+      "query": "What are the customer support working hours?"
+    },
+    {
+      "category": "KYC",
+      "query": "My account is frozen because of KYC but I submitted documents"
+    },
+    {
+      "category": "General",
+      "query": "Can I speak with a customer service representative?"
+    },
+    {
+      "category": "KYC",
+      "query": "I want to complete the bank's video verification process"
+    },
+    {
+      "category": "Account Access",
+      "query": "I cannot access my account through the mobile app"
+    },
+    {
+      "category": "Account Access",
+      "query": "The login page keeps showing an authentication error"
+    },
+    {
+      "category": "Account Access",
+      "query": "I am having trouble signing in to online banking"
+    },
+    {
+      "category": "Loan",
+      "query": "I want to request a copy of my loan agreement"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "My UPI ID was used to transfer money without my consent"
+    },
+    {
+      "category": "General",
+      "query": "What types of savings accounts are available"
+    },
+    {
+      "category": "Loan",
+      "query": "My personal loan was approved but I haven't received the amount"
+    },
+    {
+      "category": "Loan",
+      "query": "I want to know the remaining balance on my home loan"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "I found a duplicate charge of \u20b9999 on my statement"
+    },
+    {
+      "category": "KYC",
+      "query": "I received a notification asking me to update my KYC"
+    },
+    {
+      "category": "Account Access",
+      "query": "I forgot the security credentials for my banking profile"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "There's an ATM withdrawal of \u20b97,500 from Hyderabad but I'm in Chandigarh"
+    },
+    {
+      "category": "Account Access",
+      "query": "I cannot log in to my bank account"
+    },
+    {
+      "category": "Loan",
+      "query": "I want to restructure my loan due to job loss"
+    },
+    {
+      "category": "General",
+      "query": "How can I download the mobile banking application?"
+    },
+    {
+      "category": "KYC",
+      "query": "Can I complete customer verification at a bank branch"
+    },
+    {
+      "category": "General",
+      "query": "What are your bank branch opening hours?"
+    },
+    {
+      "category": "Fraud/Unauthorized",
+      "query": "My account shows a withdrawal I never made"
+    },
+    {
+      "category": "KYC",
+      "query": "The bank requested fresh documents for KYC compliance"
+    },
+    {
+      "category": "Loan",
+      "query": "I want to foreclose my car loan"
+    },
+    {
+      "category": "General",
+      "query": "How do I give feedback about the service?"
     }
   ]
 }
