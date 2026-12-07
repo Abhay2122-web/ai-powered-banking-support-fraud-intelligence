@@ -1,8 +1,8 @@
 
 """Leakage-aware NLP intent classifier.
 
-Near-duplicate customer queries are grouped by a normalized template before
-splitting, so variants of the same template cannot appear in both partitions.
+Near-duplicate customer queries are grouped by normalized templates
+before splitting to reduce data leakage between training and testing.
 """
 
 import re
@@ -10,7 +10,7 @@ import json
 import joblib
 import pandas as pd
 
-from sklearn.pipeline import Pipeline
+from sklearn.pipeline import Pipeline, FeatureUnion
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import train_test_split
@@ -28,7 +28,8 @@ REPORT_PATH = MODEL_DIR / "intent_evaluation.json"
 
 
 def normalize_template(text: str) -> str:
-    """Replace variable amounts, dates and numeric IDs to group query templates."""
+    """Normalize amounts, dates, and numeric reference IDs."""
+
     text = str(text).lower().strip()
 
     text = re.sub(
@@ -53,20 +54,24 @@ def normalize_template(text: str) -> str:
 
 
 def train_intent_model():
-    """Train and evaluate the intent classification model."""
+    """Train, evaluate, and save the intent classification model."""
 
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
 
+    # Load original support tickets.
     path = DATA_DIR / "01_support_tickets.csv"
     tickets = pd.read_csv(path)
 
-    # Add supplementary General and Account Access examples.
-    for supplemental_name in [
+    # Load supplementary synthetic examples.
+    supplemental_files = [
         "05_general_queries.csv",
         "07_account_access_queries.csv",
-    ]:
+        "09_nlp_improvement_queries.csv",
+    ]
 
-        supplemental_path = DATA_DIR / supplemental_name
+    for filename in supplemental_files:
+
+        supplemental_path = DATA_DIR / filename
 
         if supplemental_path.exists():
 
@@ -86,7 +91,8 @@ def train_intent_model():
     if not required.issubset(tickets.columns):
 
         raise ValueError(
-            f"Missing required columns: {required - set(tickets.columns)}"
+            f"Missing required columns: "
+            f"{required - set(tickets.columns)}"
         )
 
     # Remove missing and empty records.
@@ -98,7 +104,7 @@ def train_intent_model():
         tickets["query_text"].astype(str).str.strip()
     )
 
-    tickets = tickets[tickets.query_text.ne("")]
+    tickets = tickets[tickets["query_text"] != ""].copy()
 
     # Normalize queries to identify duplicate templates.
     tickets["template_group"] = (
@@ -107,7 +113,7 @@ def train_intent_model():
 
     # Keep one representative per normalized template.
     unique = tickets.drop_duplicates(
-        "template_group"
+        subset=["template_group"]
     ).copy()
 
     group_counts = unique.groupby("category").size()
@@ -127,20 +133,35 @@ def train_intent_model():
         stratify=unique["category"],
     )
 
-    # Word TF-IDF + Logistic Regression.
-    # Selected using the 5-fold cross-validation experiment.
+    # Word TF-IDF features.
+    word_vectorizer = TfidfVectorizer(
+        analyzer="word",
+        ngram_range=(1, 2),
+        min_df=1,
+        max_features=15000,
+        sublinear_tf=True,
+        strip_accents="unicode",
+    )
+
+    # Character TF-IDF features.
+    char_vectorizer = TfidfVectorizer(
+        analyzer="char",
+        ngram_range=(2, 5),
+        min_df=1,
+        max_features=20000,
+        sublinear_tf=True,
+        strip_accents="unicode",
+    )
+
+    # Combine word and character features.
+    combined_features = FeatureUnion([
+        ("word", word_vectorizer),
+        ("char", char_vectorizer),
+    ])
+
+    # Build the classification pipeline.
     model = Pipeline([
-        (
-            "tfidf",
-            TfidfVectorizer(
-                analyzer="word",
-                ngram_range=(1, 2),
-                min_df=1,
-                max_features=15000,
-                sublinear_tf=True,
-                strip_accents="unicode",
-            ),
-        ),
+        ("features", combined_features),
         (
             "clf",
             LogisticRegression(
@@ -167,12 +188,15 @@ def train_intent_model():
 
     original_tickets = pd.read_csv(path)
 
+    # Prepare evaluation report.
     report = {
         "evaluation": (
             "grouped holdout on unique normalized query templates"
         ),
 
-        "model": "Word TF-IDF + Logistic Regression",
+        "model": (
+            "Word + Character TF-IDF + Logistic Regression"
+        ),
 
         "original_rows": int(len(tickets)),
 
@@ -180,24 +204,24 @@ def train_intent_model():
             (tickets.category == "General").sum()
         ),
 
-        "synthetic_account_access_examples_added": int(
-            (tickets.category == "Account Access").sum()
-        ) - int(
-            (original_tickets.category == "Account Access").sum()
+        "synthetic_account_access_examples_added": (
+            int((tickets.category == "Account Access").sum())
+            - int(
+                (original_tickets.category == "Account Access").sum()
+            )
         ),
 
         "note": (
-            "General examples are curated synthetic examples added "
-            "because the supplied ticket dataset contains no General category."
+            "The dataset includes supplementary synthetic examples. "
+            "Results should not be interpreted as real-world banking "
+            "performance without independent real-world validation."
         ),
 
         "exact_unique_queries": int(
             tickets.query_text.nunique()
         ),
 
-        "unique_normalized_templates": int(
-            len(unique)
-        ),
+        "unique_normalized_templates": int(len(unique)),
 
         "duplicate_rows_excluded_from_training_weight": int(
             len(tickets) - len(unique)
@@ -264,9 +288,9 @@ def train_intent_model():
         "train_templates": report["train_templates"],
         "test_templates": report["test_templates"],
         "exact_unique_queries": report["exact_unique_queries"],
-        "unique_normalized_templates": report[
-            "unique_normalized_templates"
-        ],
+        "unique_normalized_templates": (
+            report["unique_normalized_templates"]
+        ),
         "classification_report": classification_report(
             test_df.category,
             predictions,
@@ -279,7 +303,7 @@ def train_intent_model():
 
 
 def load_intent_model():
-    """Load the saved intent model or train it if missing."""
+    """Load the saved model or train it if it does not exist."""
 
     if not MODEL_PATH.exists():
         train_intent_model()
@@ -288,7 +312,7 @@ def load_intent_model():
 
 
 def predict_intent(model, query: str) -> str:
-    """Apply banking phrase rules before statistical classification."""
+    """Apply banking phrase rules before ML classification."""
 
     text = re.sub(
         r"\s+",

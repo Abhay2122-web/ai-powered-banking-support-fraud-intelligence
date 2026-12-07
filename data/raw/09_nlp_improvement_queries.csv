@@ -1,0 +1,101 @@
+﻿query_text,category
+"I noticed a card payment that I do not recognize",Fraud/Unauthorized
+"Someone used my debit card without my permission",Fraud/Unauthorized
+"My account shows a withdrawal I never made",Fraud/Unauthorized
+"I received a suspicious payment notification",Fraud/Unauthorized
+"An unknown merchant charged my bank account",Fraud/Unauthorized
+"My card was used for an online purchase without me",Fraud/Unauthorized
+"I suspect someone has accessed my bank account",Fraud/Unauthorized
+"There is an unfamiliar UPI payment in my statement",Fraud/Unauthorized
+"My debit card details may have been compromised",Fraud/Unauthorized
+"I received an OTP for a transaction I did not initiate",Fraud/Unauthorized
+"An ATM withdrawal appears from a location I never visited",Fraud/Unauthorized
+"My bank statement contains an unrecognized debit",Fraud/Unauthorized
+"I want to report a suspicious card transaction",Fraud/Unauthorized
+"Several payments appeared that I did not authorize",Fraud/Unauthorized
+"I think my banking details have been stolen",Fraud/Unauthorized
+"A strange online transaction was made using my account",Fraud/Unauthorized
+"I was charged for a purchase I never completed",Fraud/Unauthorized
+"My credit card has an unfamiliar recurring payment",Fraud/Unauthorized
+"Someone may be misusing my banking credentials",Fraud/Unauthorized
+"Please help me report an unknown account debit",Fraud/Unauthorized
+"How can I check the status of my vehicle loan",Loan
+"My education loan application is still under review",Loan
+"I want to know the remaining balance on my home loan",Loan
+"My loan repayment amount looks incorrect",Loan
+"Can I change the monthly due date of my loan",Loan
+"I need information about prepaying my personal loan",Loan
+"My loan application was rejected and I need clarification",Loan
+"Where can I download my loan repayment statement",Loan
+"I have not received my loan account number",Loan
+"How do I calculate the interest on my loan",Loan
+"My business loan installment was deducted twice",Loan
+"I want to request a copy of my loan agreement",Loan
+"Can I extend the repayment period of my existing loan",Loan
+"My loan EMI payment is not reflected in the account",Loan
+"What documents are needed for an education loan",Loan
+"I want to know the current interest rate for a car loan",Loan
+"My loan account shows an overdue installment incorrectly",Loan
+"How can I close my existing personal loan",Loan
+"I need a certificate showing my outstanding loan amount",Loan
+"Can I make an additional payment toward my home loan",Loan
+"My KYC verification is still pending after submission",KYC
+"I need help correcting my identity details in KYC",KYC
+"Where can I check my customer verification status",KYC
+"My address proof was rejected during verification",KYC
+"I want to complete the bank's video verification process",KYC
+"How do I update my date of birth in my KYC record",KYC
+"The verification portal is not accepting my documents",KYC
+"My account requires updated customer identification details",KYC
+"I submitted a new photograph for identity verification",KYC
+"Can I update my residential address through KYC",KYC
+"My customer profile is marked as verification incomplete",KYC
+"I need assistance with redoing my identity verification",KYC
+"The bank requested fresh documents for KYC compliance",KYC
+"How can I confirm whether my KYC details are approved",KYC
+"My identification document upload keeps failing",KYC
+"I want to correct my name in the customer verification record",KYC
+"My KYC application reference is not showing any progress",KYC
+"Can I complete customer verification at a bank branch",KYC
+"My submitted proof of address is not visible in the portal",KYC
+"I received a notification asking me to update my KYC",KYC
+"I cannot remember my internet banking user ID",Account Access
+"My banking session keeps expiring when I sign in",Account Access
+"I am unable to unlock my online banking profile",Account Access
+"The mobile banking app rejects my login details",Account Access
+"I need assistance changing my internet banking password",Account Access
+"My account login is temporarily disabled",Account Access
+"The bank website is not accepting my user credentials",Account Access
+"I cannot sign in using my registered mobile number",Account Access
+"My banking password reset request is unsuccessful",Account Access
+"I am having trouble accessing online banking services",Account Access
+"The login page keeps returning an authentication error",Account Access
+"I forgot the security credentials for my banking profile",Account Access
+"My mobile application signed me out and will not let me back in",Account Access
+"I need help recovering access to my internet banking",Account Access
+"My user account is blocked from online services",Account Access
+"The banking application says my session is invalid",Account Access
+"I cannot complete the sign in process on the bank portal",Account Access
+"My online banking access stopped working after a password change",Account Access
+"I am unable to authenticate my banking profile",Account Access
+"The bank app does not recognize my login credentials",Account Access
+"What are the timings of your customer support service",General
+"Does the bank offer services on public holidays",General
+"Where can I find the list of bank branches",General
+"How do I register a complaint about customer service",General
+"What types of savings accounts are available",General
+"Can you explain the bank's minimum balance requirements",General
+"Where can I find information about debit card charges",General
+"How can I request a cheque book",General
+"Does the bank provide mobile banking services",General
+"How do I find the nearest cash deposit machine",General
+"Where can I read the bank's general terms and conditions",General
+"Can I receive account statements by email",General
+"What is the process for updating communication preferences",General
+"How can I contact the bank's customer care team",General
+"Where can I find information about fixed deposits",General
+"Does the bank have a service for senior citizens",General
+"How do I provide suggestions about banking services",General
+"What are the available customer support channels",General
+"Can I find the bank's holiday calendar online",General
+"Where can I learn about the bank's available services",General

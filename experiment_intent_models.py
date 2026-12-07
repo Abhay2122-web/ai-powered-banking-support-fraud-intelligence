@@ -34,6 +34,7 @@ def load_data():
     for filename in [
         "05_general_queries.csv",
         "07_account_access_queries.csv",
+        "09_nlp_improvement_queries.csv",
     ]:
         extra_path = DATA_DIR / filename
 
